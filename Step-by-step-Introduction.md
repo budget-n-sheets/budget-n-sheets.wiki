@@ -37,54 +37,42 @@ Use the tag `#ign` to ignore an expense in the accounting.
 
 For example, when you pay for the pizza total (-66.00), but your friends give you their share (-55.00). So only -11.00 should be accounted as an expense.
 
+The code `#ign` is a built-in **tag**.
+
 
 ### Bank transactions
 
-1. Register some bank transactions:
-
 		Account 1
 		day		transaction			value		tags
-		3		Pizza				-11.00
-		3		Pizza				-55.00		#ign
 		2		Transfer to Amy			-100.00		#trf
 		3		Transfer from Amy		100.00		#trf
 		5		Deposit				100.00		#dp
 		7		Withdrawal			-100.00		#wd
 
-The codes `#trf`, `#dp` and `#wd` are builtin **tags**.
+The codes `#trf`, `#dp` and `#wd` are built-in **tags**.
 
 
 ### Register paycheck
 
-1. Register your paycheck:
-
 		Account 1
 		day		transaction			value		tags
-		3		Pizza				-11.00
-		3		Pizza				-55.00		#ign
-		2		Transfer to Amy			-100.00		#trf
-		3		Transfer from Amy		100.00		#trf
-		5		Deposit				100.00		#dp
-		7		Withdrawal			-100.00		#wd
 		7		Paycheck			1000.00		#rct#trf
 
-	In the example, the paycheck (`#rct`) is credit via a bank transfer (`#trf`). If you receive the paycheck via a deposit, then use tag `#dp`.
-
-2. On the sheet tab, select the tab _Summary_. Observe column **Income**.
+Use the tag `#rct` along with one of the tags `#ign`, `#trf`, `#dp` so it is not accounted as an expense. 
 
 
 ### Make use of tools
 
 #### Format registry
 
-1. Click Add-ons > Budget n Sheets > Tools > Format registry.
+1. Click Add-ons > Budget n Sheets > Format registry.
 	* All tables are sorted in ascending order by day.
 	* Bank transactions are colored in light purple.
 	* Ignored expenses are colored light gray.
 
 #### Update cash flow
 
-1. Click Add-ons > Budget n Sheets > Tools > Update cash flow.
+1. Click Add-ons > Budget n Sheets > Update cash flow.
 2. On the sheet tab, select the tab _Cash Flow_.
 3. Search for the respective table of the tab in green.
 
