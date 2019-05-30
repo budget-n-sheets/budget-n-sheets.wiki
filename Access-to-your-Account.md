@@ -21,11 +21,14 @@ View and modify spreadsheet to keep format fancy and formulas working.
 
 # Can you trust Budget n Sheets add-on?
 
-The add-on is open-source, so every [change commited](https://github.com/guimspace/budget-n-sheets/commits/master) to the code is in full public view. You can even download and use the code in your own spreadsheet.
+The add-on is open-source, so every [change commited](https://github.com/guimspace/budget-n-sheets/commits/master) to the code is in full public view.
 
 There is no intention _ever_ to [monetize](Frequently-Asked-Questions#how-do-you-profit) the add-on. It started as a personal project and it still remains the same, so there is no interest in data mining.
 
-It is perfectly fine to question the trustworthiness. Before an add-on is listed in the Chrome Web Store, an add-on curator from Google will [review](https://developers.google.com/gsuite/add-ons/how-tos/publishing-editor-addons) the add-on. After that, it is necessary to pass a [oauth client verification](https://developers.google.com/apps-script/guides/client-verification) where all scopes - like mail service - and privacy policy are reviewed.
+Finally, the add-on has been subjected to a review.
+> Add-on review is a process where add-ons are examined to confirm they meet Google's design, content, and style guidelines prior to being published publicly. Add-on review ensures that add-ons presented in the Chrome Web Store and G Suite Marketplace provide a good user experience, which in turn reflects well on the add-on developer.
+
+[Read more](https://developers.google.com/gsuite/add-ons/concepts/addon-review)
 
 ## References
 - [Google Account - Security](https://myaccount.google.com/security)
