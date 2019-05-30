@@ -25,20 +25,17 @@ Register expenses:
 		day		transaction			value		tags
 		3		Pizza				-11.00
 
-Notice how the value of **Expenses** in the header of each table is updated.
-
 
 ### Ignore an expense
 
-1. Add a registry of an (ignored) expense:
+Use the tag `#ign` to ignore an expense in the accounting.
 
 		Account 1
 		day		transaction			value		tags
 		3		Pizza				-11.00
 		3		Pizza				-55.00		#ign
 
-The value of **Expenses** is not updated. As an example, this is handy when you pay for the whole pizza (-66.00), but your friends give their share (-55.00) to you in cash. So only -11.00 should be accounted as an expense.
-The code `#ign` is a builtin **tag**.
+For example, when you pay for the pizza total (-66.00), but your friends give you their share (-55.00). So only -11.00 should be accounted as an expense.
 
 
 ### Bank transactions
