@@ -4,7 +4,7 @@
 * ["Last edit was made seconds ago by anonymous"](#last-edit-was-made-seconds-ago-by-anonymous)
 * [What are all these permissions?](#what-are-all-these-permissions)
 * [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
-* [How do you profit?](#how-do-you-profit)
+* [How can I contribute?](#how-do-you-profit)
 
 
 ## Is it free to use/ad-free/open source?
@@ -28,5 +28,5 @@ See [Access to your Account - What are all these permissions?](Access-to-your-Ac
 See [Deactivate or Uninstall Budget n Sheets](Deactivate-or-Uninstall-Lazy-Notes-Extras).
 
 
-## How do you profit?
-No profit, only a desire to be [open-source](https://en.wikipedia.org/wiki/Open-source_software). You can show your support with [a donation](https://sites.google.com/view/guimspace/donate).
+## How can I contribute?
+The add-on is free of ads and free for you to use! You can donate to the developer via [PayPal](https://sites.google.com/view/guimspace/donate).
