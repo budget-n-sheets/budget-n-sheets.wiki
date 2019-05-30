@@ -27,5 +27,5 @@ This option removes Budget n Sheets from all spreadsheets.
 
 
 # Reference
-* [Apps with access to your account](https://support.google.com/accounts/answer/3466521)
-* [Use add-ons & Apps Script - Uninstall an add-on](https://support.google.com/docs/answer/2942256)
+- [Third-party sites & apps with access to your account](https://support.google.com/accounts/answer/3466521)
+- [Use add-ons & Apps Script - Uninstall an add-on](https://support.google.com/docs/answer/2942256)
