@@ -58,7 +58,7 @@ The codes `#trf`, `#dp` and `#wd` are built-in **tags**.
 		day		transaction			value		tags
 		7		Paycheck			1000.00		#rct#trf
 
-Use the tag `#rct` along with one of the tags `#ign`, `#trf`, `#dp` so it is not accounted as an expense. 
+Use the tag `#rct` along with one of the tags `#ign`, `#trf` or `#dp` so it is not accounted as an expense. 
 
 
 ### Make use of tools
@@ -81,13 +81,13 @@ Use the tag `#rct` along with one of the tags `#ign`, `#trf`, `#dp` so it is not
 # 3. Custom tags
 
 1. On the sheet tab, select the tab in green.
-2. Click Add-ons > Budget n Sheets > Open tags dashboard.
+2. Click Add-ons > Budget n Sheets > Open Tags panel.
 3. Click on the button **New Tag**.
 4. Create the following tag:
 
 		Name			Pizza
 		Description
-		Keyword		pizza
+		Code			pizza
 		Category		Food and supply
 
 5. Close the _Tags dashboard_.
@@ -116,7 +116,7 @@ Use the tag `#rct` along with one of the tags `#ign`, `#trf`, `#dp` so it is not
 
 You can track bank account balance along with the bank transactions.
 
-1. Click Add-ons > Budget n Sheets > Open tables panel.
+1. Click Add-ons > Budget n Sheets > Open Accounts & Cards panel.
 2. Select an account to correct the balance value.
 3. Choose the **Initial month** of the account.
 3. Update the **Balance** value.
@@ -128,7 +128,7 @@ You can track bank account balance along with the bank transactions.
 
 You can track credit card transactions and balance in a dedicated sheet.
 
-1. Click Add-ons > Budget n Sheets > Open tables panel.
+1. Click Add-ons > Budget n Sheets > Open Accounts & Cards panel.
 2. Click on **+ Add card**.
 3. Choose a name and a code for your card.
 
@@ -154,7 +154,7 @@ You can track credit card transactions and balance in a dedicated sheet.
 
 	In the example, the registries of days `-29`, `-27` and `-23` indicates that they occurred one or more months earlier (for example, in April); the card bill "closed", so the transactions go to the next bill (May).
 
-6. Click Add-ons > Budget n Sheets > Tools > Format registry.
+6. Click Add-ons > Budget n Sheets > Format registry.
 
 
 
