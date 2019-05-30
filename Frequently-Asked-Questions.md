@@ -17,7 +17,9 @@ Yes, yes and yes. The add-on does **not** run ads, there is no intention _ever_ 
 
 
 ## "Last edit was made seconds ago by anonymous"
-When the add-on makes changes to the spreadsheet, it shows as an anonymous update. The add-on does not change the sharing settings of the spreadsheet. You can always review the version history to see [what's changed the file](https://support.google.com/docs/answer/190843) and [who has access](https://support.google.com/docs/answer/2494893) as well.
+When the add-on makes changes to the spreadsheet, it shows as an anonymous update. The add-on never changes the sharing settings of the spreadsheet.
+
+You can always review the version history to see [what's changed the file](https://support.google.com/docs/answer/190843) and [who has access](https://support.google.com/docs/answer/2494893) as well.
 
 
 ## What are all these permissions?
