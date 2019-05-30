@@ -1,7 +1,6 @@
 - [Access to your Account](Access-to-your-Account)
    - [What are all these permissions?](Access-to-your-Account#what-are-all-these-permissions)
    - [Can you trust Budget n Sheets add-on?](Access-to-your-Account#can-you-trust-budget-n-sheets-add-on)
-- [Add-on Updates & Maintenance](Add-on-Updates-&-Maintenance)
 - [Step-by-step Introduction](Step-by-step-Introduction)
   1. [Starting a budget spreadsheet](Step-by-step-Introduction#1-start-a-budget-spreadsheet)
   2. [Registering transactions](Step-by-step-Introduction#2-registering-transactions)
