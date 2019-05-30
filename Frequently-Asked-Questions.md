@@ -16,6 +16,10 @@ Yes, yes and yes. The add-on does **not** run ads, there is no intention _ever_ 
 2. Choose settings for **Recalculation**: On change and every hour.
 
 
+## Protected ranges and sheets
+See [Step-by-step Introduction - Protected sheets and ranges](Step-by-step-Introduction#protected-sheets-and-ranges).
+
+
 ## "Last edit was made seconds ago by anonymous"
 When the add-on makes changes to the spreadsheet, it shows as an anonymous update. The add-on never changes the sharing settings of the spreadsheet.
 
