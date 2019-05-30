@@ -30,7 +30,5 @@ It is perfectly fine to question the trustworthiness. Before an add-on is listed
 ## References
 - [Google Account - Security](https://myaccount.google.com/security)
     - [Apps with access to your account](https://myaccount.google.com/permissions)
-- [Google Account Help](https://support.google.com/accounts)
-    - [Apps with access to your account](https://support.google.com/accounts/answer/3466521)
-- [Docs editors Help](https://support.google.com/docs)
-    - [Use add-ons & Apps Script](https://support.google.com/docs/answer/2942256)
+- [Third-party sites & apps with access to your account](https://support.google.com/accounts/answer/3466521)
+- [Use add-ons & Apps Script](https://support.google.com/docs/answer/2942256)
