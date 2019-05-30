@@ -28,7 +28,7 @@ There is no intention _ever_ to [monetize](Frequently-Asked-Questions#how-do-you
 It is perfectly fine to question the trustworthiness. Before an add-on is listed in the Chrome Web Store, an add-on curator from Google will [review](https://developers.google.com/gsuite/add-ons/how-tos/publishing-editor-addons) the add-on. After that, it is necessary to pass a [oauth client verification](https://developers.google.com/apps-script/guides/client-verification) where all scopes - like mail service - and privacy policy are reviewed.
 
 ## References
-- [Google Account Sign-in & Security](https://myaccount.google.com/security)
+- [Google Account - Security](https://myaccount.google.com/security)
     - [Apps with access to your account](https://myaccount.google.com/permissions)
 - [Google Account Help](https://support.google.com/accounts)
     - [Apps with access to your account](https://support.google.com/accounts/answer/3466521)
