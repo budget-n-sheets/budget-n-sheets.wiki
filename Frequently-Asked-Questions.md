@@ -4,7 +4,7 @@
 * ["Last edit was made seconds ago by anonymous"](#last-edit-was-made-seconds-ago-by-anonymous)
 * [What are all these permissions?](#what-are-all-these-permissions)
 * [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
-* [How can I contribute?](#how-do-you-profit)
+* [How can I contribute?](#how-can-i-contribute)
 
 
 ## Is it free to use/ad-free/open source?
@@ -25,7 +25,7 @@ See [Access to your Account - What are all these permissions?](Access-to-your-Ac
 
 
 ## How do I deactivate/uninstall the add-on?
-See [Deactivate or Uninstall Budget n Sheets](Deactivate-or-Uninstall-Lazy-Notes-Extras).
+See [Deactivate or Uninstall Budget n Sheets](Deactivate-or-Uninstall-Budget-n-Sheets).
 
 
 ## How can I contribute?
