@@ -1,13 +1,13 @@
 # 1. Start a budget spreadsheet
 
 1. Open Google [Sheets](https://docs.google.com/spreadsheets/u/0/) and start a blank spreadsheet.
-2. Click Add-ons > Budget n Sheets > Start budget spreadsheet.
-3. See below an explanation of some options in **Specs**:
+2. Click Add-ons > Budget n Sheets > Start budget sheet.
+3. Choose the specs of your spreadsheet:
   * **Financial year** Choose the year of the transactions.
   * **Initial month** This option affects formulas and calculus. For example, the average of monthly expenses is from the initial month to December.
     * **Accounts** This option reproduces tables to register bank transactions, so you can select an equal number of bank accounts you own.
 
-At this point, the add-on will start to import and format your new budget spreadsheet. It may take up to two minutes to finish the process.
+It may take up to two minutes to prepare your budget spreadsheet.
 
 
 
@@ -15,21 +15,17 @@ At this point, the add-on will start to import and format your new budget spread
 
 ### General expenses
 
-1. On the sheet tab, select the tab in green.
-2. Simply register an expense in table _Wallet_:
+Register expenses:
 
 		Wallet
 		day		transaction			value		tags
 		2		Coffee shop			-7.00
 
-
-3. Now, register another expense in another table:
-
 		Account 1
 		day		transaction			value		tags
 		3		Pizza				-11.00
 
-Notice how the value of **Expenses** in the header is updated.
+Notice how the value of **Expenses** in the header of each table is updated.
 
 
 ### Ignore an expense
