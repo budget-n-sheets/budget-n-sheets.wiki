@@ -187,6 +187,12 @@ Editing protected sheets and ranges can break the spreadsheet's functionality, t
 You can insert a new sheet and make a cell reference to the (protected) range containing the values you want to work on.
 
 
+
+## Formulas and accounting
+
+See [**Calculus**](Calculus).
+
+
 ## Plus and minus signs
 
 		Minus sign
