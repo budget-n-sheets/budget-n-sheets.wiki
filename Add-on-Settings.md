@@ -22,3 +22,5 @@ Calendar events are included in the update of the cash flow.
 
 ### Tag zeros
 Transactions and calendar events* with value 0.00 and at least one custom tag have its value replaced with the average value of the tag.
+
+\* - Requires a [calendar](#calendar) selected.
