@@ -195,13 +195,12 @@ See [**Calculus**](Calculus).
 
 ## Plus and minus signs
 
-		Minus sign
+		Minus sign (decreases your balance)
 		Pizza					-10.00
 		Withdrawal				-10.00
 		Transfer from me to Amy			-10.00
 
-
-		Plus sign
+		Plus sign (increases your balance)
 		Refund					10.00
 		Paycheck				10.00
 		Deposit					10.00
