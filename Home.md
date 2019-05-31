@@ -3,6 +3,7 @@
    - [Can you trust Budget n Sheets add-on?](Access-to-your-Account#can-you-trust-budget-n-sheets-add-on)
 - [Add-on Settings](Add-on-Settings)
 - [Bill Calendar](Bill-Calendar)
+- [Calculus](Calculus)
 - [Cash Flow](Cash-Flow)
 - [Step-by-step Introduction](Step-by-step-Introduction)
   1. [Starting a budget spreadsheet](Step-by-step-Introduction#1-start-a-budget-spreadsheet)
