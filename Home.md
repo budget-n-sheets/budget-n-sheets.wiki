@@ -1,6 +1,9 @@
 - [Access to your Account](Access-to-your-Account)
    - [What are all these permissions?](Access-to-your-Account#what-are-all-these-permissions)
    - [Can you trust Budget n Sheets add-on?](Access-to-your-Account#can-you-trust-budget-n-sheets-add-on)
+- [Add-on Settings](Add-on-Settings)
+- [Bill Calendar](Bill-Calendar)
+- [Cash Flow](Cash-Flow)
 - [Step-by-step Introduction](Step-by-step-Introduction)
   1. [Starting a budget spreadsheet](Step-by-step-Introduction#1-start-a-budget-spreadsheet)
   2. [Registering transactions](Step-by-step-Introduction#2-registering-transactions)
@@ -8,8 +11,6 @@
   4. [Fix account balance](Step-by-step-Introduction#4-fix-account-balance)
   5. [Add (credit) cards](Step-by-step-Introduction#5-add-credit-cards)
   6. [Basics](Step-by-step-Introduction#6-basics)
-- [Bill Calendar](Bill-Calendar)
-- [Cash Flow](Cash-Flow)
 
 ***
 
