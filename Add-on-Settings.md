@@ -1,0 +1,24 @@
+## General
+
+### Initial month
+This option affects formulas and calculus. For example, the average of monthly expenses is from the initial month to the past month. See [**Calculus**](https://github.com/guimspace/budget-n-sheets/wiki/Calculus) for more details.
+
+
+
+## Bill Calendar
+
+### Calendar
+Select a Google Calendar to sync its events to the spreadsheet or cash flow.
+
+### Sync calendar to spreadsheet
+Calendar events of the date are automatically posted in the month-sheet or Cards sheet.
+
+
+
+## Cash Flow
+
+### Sync calendar to cash flow
+Calendar events are included in the update of the cash flow.
+
+### Tag zeros
+Transactions and calendar events* with value 0.00 and at least one custom tag have its value replaced with the average value of the tag.
