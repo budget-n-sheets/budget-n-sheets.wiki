@@ -1,6 +1,6 @@
 Sync your prefered financial Google Calendar to the budget spreadsheet! Budget n Sheets can post calendar events to the spreadsheet and also include them in the cash flow updates.
 
-## Test It Yourself
+## Test it yourself
 
 1. [Create a new calendar](https://support.google.com/calendar/answer/37095) for bills - or use your prefered calendar.
 2. [Create an event](https://support.google.com/calendar/answer/72143):
@@ -34,7 +34,7 @@ To sync a calendar event, some details are necessary in the description of the e
 
 A detail can be anywhere and in any order. Only the first occurence of each detail is used. For example, if the description has multiple values respecting the format, the first one will be evaluated.
 
-### Example of event
+#### Example of event
 
 ```
 Title		Coffee addict
@@ -47,6 +47,7 @@ Description	-$12.34, Bank A
 		I love saturdays!
 		#coffee #weekly
 ```
+
 
 
 ## References
