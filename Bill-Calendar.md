@@ -32,7 +32,7 @@ To sync a calendar event, some details are necessary in the description of the e
 - Codes of tags with `#`  
   **Example** `#foo #bar`
 
-A detail can be anywhere and in any order. Only the first occurence of each detail is used. For example, if the description has multiple values respecting the format, the first one will be evaluated.
+A detail can be anywhere and in any order. Only the first occurrence of each detail is used. For example, if the description has multiple values respecting the format, the first one will be evaluated.
 
 #### Example of event
 
