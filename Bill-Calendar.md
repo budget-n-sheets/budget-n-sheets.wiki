@@ -1,4 +1,4 @@
-Sync your prefered financial Google Calendar to the budget spreadsheet! Budget n Sheets can post calendar events to the spreadsheet and also include them in the cash flow updates.
+Sync your preferred financial Google Calendar to the budget spreadsheet! Budget n Sheets can post calendar events to the spreadsheet, and include them in the cash flow updates as well.
 
 ## Test it yourself
 
@@ -11,16 +11,16 @@ Description:	Bank A
 		-$12.34
 ```
 
-\* - Replace `Bank A` with the name of your [account](Step-by-step-Introduction#4-fix-account-balance).  
+\* - Replace `Bank A` with the name of one of the [accounts](Step-by-step-Introduction#4-fix-account-balance) in the spreadsheet.  
 \*\* - If your spreadsheet uses comma (`,`) as decimal separator, enter `-$12,34` instead.
 
 3. Open the add-on settings: Add-ons > Budget n Sheets > Edit settings.
 4. In the option **Calendar**, select the calendar from step 1.
 5. Check the option **Sync calendar to cash flow**.
-6. Select the sheet **Cash Flow** and locate the table of the month of event.
+6. Select the sheet **Cash Flow** and locate the table of the respective month.
 7. Click Add-ons > Budget n Sheets > Update cash flow.
 
-If you check the option **Sync calendar to spreadsheet**, on the date of the event, the add-on will automatically post it in the spreadsheet.
+If you check the option **Sync calendar to spreadsheet**, then, on the date of the event, the add-on will automatically post it in the spreadsheet.
 
 
 ## Create events
@@ -32,7 +32,7 @@ To sync a calendar event, some details are necessary in the description of the e
 - Codes of tags with `#`  
   **Example** `#foo #bar`
 
-A detail can be anywhere and in any order. Only the first occurrence of each detail is used. For example, if the description has multiple values respecting the format, the first one will be evaluated.
+The details can be anywhere in the description, and in any order. Only the first occurrence of each detail is used. For example, if the description has multiple values respecting the format, the first one will be evaluated.
 
 #### Example of event
 
