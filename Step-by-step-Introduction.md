@@ -5,7 +5,7 @@
 3. Choose the specs of your spreadsheet:
   * **Financial year** Choose the year of the transactions.
   * **Initial month** This option affects formulas and calculus. For example, the average of monthly expenses is from the initial month to December.
-  * **Accounts** This option reproduces tables to register bank transactions, so you can select an equal number of bank accounts you own.
+  * **Accounts** This option reproduces tables to register bank transactions.
 
 It may take up to two minutes to prepare your budget spreadsheet.
 
