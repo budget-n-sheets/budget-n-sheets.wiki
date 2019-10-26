@@ -1,6 +1,6 @@
 * [Is it free to use/ad-free/open source?](#is-it-free-to-usead-freeopen-source)
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
-* [Why is this range/sheet protected?](#protected-ranges-and-sheets)
+* [Why is this range/sheet protected?](#why-is-this-rangesheet-protected)
 * ["Last edit was made seconds ago by anonymous"](#last-edit-was-made-seconds-ago-by-anonymous)
 * [What are all these permissions?](#what-are-all-these-permissions)
 * [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
