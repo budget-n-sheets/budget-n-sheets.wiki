@@ -1,5 +1,10 @@
 ## General
 
+### Financial Year
+It is not possible to change the financial year because such a change would affect formulas, calculus, dates, tools and the spreadsheet.  
+If you need a budget spreadsheet with a different financial year, build a new spreadsheet.
+
+
 ### Initial month
 This option affects formulas and calculus. For example, the average of monthly expenses is from the initial month to the past month. See [**Calculus**](https://github.com/guimspace/budget-n-sheets/wiki/Calculus) for more details.
 
