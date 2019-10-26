@@ -1,3 +1,4 @@
+* [Why is my add-on not updating?]()
 * [Is it free to use/ad-free/open source?](#is-it-free-to-usead-freeopen-source)
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
 * [Why is this range/sheet protected?](#why-is-this-rangesheet-protected)
@@ -6,6 +7,11 @@
 * [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
 * [How can I contribute?](#how-can-i-contribute)
 
+
+## Why is my add-on not updating?
+When a new version of the add-on is released, it is necessary to re-open the spreadsheet in order to allow the add-on to be updated.  
+
+If you keep seeing the message "Please re-open the spreadsheet to update the add-on.", wait a few minutes to try again, or [report a problem](https://forms.gle/sVzBD4345hWh5gYB8).
 
 ## Is it free to use/ad-free/open source?
 Yes, yes and yes. The add-on does **not** run ads, there is no intention _ever_ to monetize the add-on, and the source-code is available at https://github.com/guimspace/budget-n-sheets.
