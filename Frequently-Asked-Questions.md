@@ -1,4 +1,4 @@
-* [Why is my add-on not updating?]()
+* [Why is my add-on not updating?](#why-is-my-add-on-not-updating)
 * [Is it free to use/ad-free/open source?](#is-it-free-to-usead-freeopen-source)
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
 * [Why is this range/sheet protected?](#why-is-this-rangesheet-protected)
