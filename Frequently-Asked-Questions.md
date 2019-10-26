@@ -1,6 +1,6 @@
 * [Is it free to use/ad-free/open source?](#is-it-free-to-usead-freeopen-source)
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
-* [Protected ranges and sheets](#protected-ranges-and-sheets)
+* [Why is this range/sheet protected?](#protected-ranges-and-sheets)
 * ["Last edit was made seconds ago by anonymous"](#last-edit-was-made-seconds-ago-by-anonymous)
 * [What are all these permissions?](#what-are-all-these-permissions)
 * [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
@@ -16,7 +16,7 @@ Yes, yes and yes. The add-on does **not** run ads, there is no intention _ever_ 
 2. Choose settings for **Recalculation**: On change and every hour.
 
 
-## Protected ranges and sheets
+## Why is this range/sheet protected?
 See [Step-by-step Introduction - Protected sheets and ranges](Step-by-step-Introduction#protected-sheets-and-ranges).
 
 
