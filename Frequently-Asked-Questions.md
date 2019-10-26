@@ -17,7 +17,9 @@ Yes, yes and yes. The add-on does **not** run ads, there is no intention _ever_ 
 
 
 ## Why is this range/sheet protected?
-See [Step-by-step Introduction - Protected sheets and ranges](Step-by-step-Introduction#protected-sheets-and-ranges).
+Editing protected sheets and ranges can break the spreadsheet's functionality, the add-on may not work properly and updates to the spreadsheet can fail as well.
+
+Read more: [Protected sheets and ranges](Step-by-step-Introduction#protected-sheets-and-ranges).
 
 
 ## "Last edit was made seconds ago by anonymous"
