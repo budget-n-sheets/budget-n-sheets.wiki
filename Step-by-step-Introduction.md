@@ -80,18 +80,15 @@ Use the tag `#rct` along with one of the tags `#ign`, `#trf` or `#dp` so it is n
 
 # 3. Custom tags
 
-1. On the sheet tab, select the tab in green.
-2. Click Add-ons > Budget n Sheets > Open Tags panel.
-3. Click on the button **New Tag**.
-4. Create the following tag:
+1. Select the sheet Tags (in orange).
+2. Create a new tag by inserting the details below in any empty row.
 
 		Name			Pizza
-		Description
-		Code			pizza
 		Category		Food and supply
+		Code			pizza
 
-5. Close the _Tags dashboard_.
-6. Add the tag to the registry
+3. Select a month sheet.
+4. Add the tag to the registry
 
 	From:
 
@@ -107,8 +104,8 @@ Use the tag `#rct` along with one of the tags `#ign`, `#trf` or `#dp` so it is n
 		3		Pizza			-11.00		#pizza
 		3		Pizza			-55.00		#ign
 
-7. Open the _Tags dashboard_ (step 2).
-8. Click on the tag **Pizza** in the list to view stats.
+5. Open the _Tags dashboard_ (step 2).
+6. Click on the tag **Pizza** in the list to view stats.
 
 
 
