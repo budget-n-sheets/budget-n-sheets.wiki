@@ -54,7 +54,7 @@ A muted calendar event is not [synced with the spreadsheet](Add-on-Settings#sync
 
 To mute a calendar event, add `@mute` anywhere in the description.
 
-### Calendars and events not owned by you
+## Calendars and events not owned by you
 
 If you select a calendar that you do not own, the events visible to you are posted in your spreadsheet, but they are not be muted. In this case, ask the owner of the calendar to mute the events if necessary.
 
