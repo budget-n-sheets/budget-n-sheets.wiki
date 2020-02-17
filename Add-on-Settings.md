@@ -12,7 +12,7 @@ This option affects formulas and calculus. For example, the average of monthly e
 
 # Bill Calendar
 
-### Calendar
+## Calendar
 Select a Google Calendar to sync its events to the spreadsheet or cash flow.
 
 **Note:** calendars and events not owned by you affects how the calendar is synced with the spreadsheet. [Learn more](Bill-Calendar#calendars-and-events-not-owned-by-you).
