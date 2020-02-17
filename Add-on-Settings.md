@@ -15,14 +15,14 @@ This option affects formulas and calculus. For example, the average of monthly e
 ### Calendar
 Select a Google Calendar to sync its events to the spreadsheet or cash flow.
 
-### Sync calendar to spreadsheet
+### Sync calendar with spreadsheet
 Calendar events of the date are automatically posted in the month-sheet or Cards sheet.
 
 
 
 ## Cash Flow
 
-### Sync calendar to cash flow
+### Sync calendar with cash flow
 Calendar events are included in the update of the cash flow.
 
 ### Tag zeros
