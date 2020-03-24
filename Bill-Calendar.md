@@ -2,7 +2,7 @@ Sync your preferred financial Google Calendar to the budget spreadsheet! Budget 
 
 ## Test it yourself
 
-1. [Create a new calendar](https://support.google.com/calendar/answer/37095) for bills - or use your prefered calendar.
+1. [Create a new calendar](https://support.google.com/calendar/answer/37095) for bills - or use your preferred calendar.
 2. [Create an event](https://support.google.com/calendar/answer/72143):
 ```
 Title:		Coffee shop
