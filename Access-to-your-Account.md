@@ -3,7 +3,7 @@ See below for an explanation of permissions as listed in [Apps with access to yo
 
 
 ### Google Calendar
-Read and modify calendar events from selected calendar in the **Settings** sidebar.
+Read calendar events from selected calendar in the **Settings** sidebar.
 
 
 ### Google Docs
