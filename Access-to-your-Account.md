@@ -12,7 +12,6 @@ View and modify spreadsheet to keep format fancy and formulas working.
 
 ### Basic account info
 * **View your email address:** See **Additional access**.
-* **Know who you are on Google:** To verify ownership of the spreadsheet.
 
 ### Additional access
 * **Allow this application to run when you are not present:** Budget n Sheets executes routine maintenance, like applying updates, formatting the registry and keeping the cash flow updated.
