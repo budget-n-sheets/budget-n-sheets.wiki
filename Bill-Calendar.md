@@ -59,8 +59,3 @@ To mute a calendar event, add `@mute` anywhere in the description.
 If you select a calendar that you do not own, the events visible to you are posted in your spreadsheet, but they are not be muted. In this case, ask the owner of the calendar to mute the events if necessary.
 
 Events that you are invited to are posted in your spreadsheet and muted, but the changes may reflect only to your calendar.
-
-
-## References
-* [Google Calendar Help Center](https://support.google.com/calendar/)
-
