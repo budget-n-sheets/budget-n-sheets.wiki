@@ -30,7 +30,7 @@ To sync a calendar event, some details are necessary in the description of the e
 - Value in the format `$0.00; -$0.00`  
   **Examples** `$1.23`, `-$1.23`, `$1234.56`, `-$1234.56`
 - Codes of tags with `#`  
-  **Example** `#foo #bar`
+  **Example** `#tag1 #tag2`
 
 The details can be anywhere in the description, and in any order. Only the first occurrence of each detail is used. For example, if the description has multiple values respecting the format, the first one will be evaluated.
 
