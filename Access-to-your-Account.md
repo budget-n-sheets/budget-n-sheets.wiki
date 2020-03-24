@@ -20,9 +20,11 @@ View and modify spreadsheet to keep format fancy and formulas working.
 
 # Can you trust Budget n Sheets add-on?
 
-The add-on is open-source, so every [change commited](https://github.com/guimspace/budget-n-sheets/commits/master) to the code is in full public view.
+The add-on is open-source, so every [change commited](https://github.com/guimspace/budget-n-sheets/commits/master) to the code is in full public view*.
 
 There is no intention _ever_ to [monetize](Frequently-Asked-Questions#how-do-you-profit) the add-on. It started as a personal project and it still remains the same, so there is no interest in data mining.
+
+\* - The full commit history will be pushed again to the master repository once the version reaches 1.0.0.
 
 ## References
 - [Google Account - Security](https://myaccount.google.com/security)
