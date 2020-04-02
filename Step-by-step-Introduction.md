@@ -80,7 +80,7 @@ Use the tag `#rct` along with one of the tags `#ign`, `#trf` or `#dp` so it is n
 
 # 3. Custom tags
 
-1. Select the sheet Tags (in orange).
+1. Select the sheet **Tags**.
 2. Create a new tag by inserting the details below in any empty row.  
 
 		Name			Pizza
@@ -104,11 +104,10 @@ Use the tag `#rct` along with one of the tags `#ign`, `#trf` or `#dp` so it is n
 		3		Pizza			-11.00		#pizza
 		3		Pizza			-55.00		#ign
 
-5. Open the _Tags_ panel: Add-ons > Budget n Sheets > Open Tags panel.
-6. Click on the tag **Pizza** in the list to view stats.
+6. Select the sheet **Tag** and view the new stats for the tag.
 
 
-# 4. Fix account balance
+# 4. Adjust account balance
 
 You can track bank account balance along with the bank transactions.
 
