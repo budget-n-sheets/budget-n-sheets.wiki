@@ -114,7 +114,7 @@ You can track bank account balance along with the bank transactions.
 
 # 5. Add (credit) cards
 
-You can track credit card transactions and balance in a dedicated sheet.
+You can track credit card transactions and balances in a dedicated sheet.
 
 1. Click Add-ons > Budget n Sheets > Open Accounts & Cards panel.
 2. Click on **+ Add card**.
@@ -122,7 +122,7 @@ You can track credit card transactions and balance in a dedicated sheet.
 
 	Example:
 
-		Name	My prefered card
+		Name	My preferred card
 		Code	BISA1234
 
 4. Select the tab _Cards_.
@@ -158,7 +158,7 @@ Basic rule: Do **not** edit protected sheets and ranges!
 - Format ranges from the menu **Format**.
    - Except for __Merge cells__ option.
 - Expand/collapse groups of columns/rows.
-- Add/remove group of columns/rows.
+- Add/remove a group of columns/rows.
 
 ### Don't
 
