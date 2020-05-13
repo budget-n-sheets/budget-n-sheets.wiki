@@ -1,17 +1,18 @@
 # 1. Start a budget spreadsheet
 
-1. Open Google [Sheets](https://docs.google.com/spreadsheets/u/0/) and start a blank spreadsheet.
+> **Notice** Read [Notice to X-Frame-Options Policy](https://github.com/guimspace/budget-n-sheets/wiki/Notice-to-X-Frame-Options-Policy) if you are having issues to start a budget sheet.
+
+1. Create a new spreadsheet from the URL [sheets.google.com/create](https://sheets.google.com/create).
 2. Click Add-ons > Budget n Sheets > Start budget sheet.
 3. Choose the specs of your spreadsheet:
-  * **Financial year** Choose the year of the transactions.
-  * **Initial month** This option affects formulas and calculus. For example, the average of monthly expenses is from the initial month to December.
-  * **Accounts** This option reproduces tables to register bank transactions.
-
-It may take up to two minutes to prepare your budget spreadsheet.
-
+  * **Financial year** The year of the transactions.
+  * **Initial month** The starting month to enter transactions in the spreadsheet.
+  * **Accounts** The number of accounts.
 
 
 # 2. Registering transactions
+
+> **Decimal separator** Use `.` (dot) or `,` (comma) as decimal separator accordingly to your spreadsheet locale.
 
 ### General expenses
 
@@ -35,9 +36,7 @@ Use the tag `#ign` to ignore an expense in the accounting.
 		3		Pizza				-11.00
 		3		Pizza				-55.00		#ign
 
-For example, when you pay for the pizza total (-66.00), but your friends give you their share (-55.00). So only -11.00 should be accounted as an expense.
-
-The code `#ign` is a built-in **tag**.
+Ignored expenses are not accounted in the total of expenses.
 
 
 ### Bank transactions
@@ -49,45 +48,39 @@ The code `#ign` is a built-in **tag**.
 		5		Deposit				100.00		#dp
 		7		Withdrawal			-100.00		#wd
 
-The codes `#trf`, `#dp` and `#wd` are built-in **tags**.
 
-
-### Register paycheck
+### Register income
 
 		Account 1
 		day		transaction			value		tags
-		7		Paycheck			1000.00		#rct#trf
+		7		Paycheck			1000.00		#rct #trf
 
-Use the tag `#rct` along with one of the tags `#ign`, `#trf` or `#dp` so it is not accounted as an expense. 
+Use the tag `#rct` along with one of the tags `#ign`, `#trf` or `#dp`. 
 
 
 ### Make use of tools
 
-#### Format registry
+#### Sort registry
 
-1. Click Add-ons > Budget n Sheets > Format registry.
-	* All tables are sorted in ascending order by day.
-	* Bank transactions are colored in light purple.
-	* Ignored expenses are colored light gray.
+1. Click Add-ons > Budget n Sheets > Sort registry.
 
 #### Update cash flow
 
 1. Click Add-ons > Budget n Sheets > Update cash flow.
-2. On the sheet tab, select the tab _Cash Flow_.
-3. Search for the respective table of the tab in green.
+2. Select the tab _Cash Flow_.
 
 
 
 # 3. Custom tags
 
 1. Select the sheet **Tags**.
-2. Create a new tag by inserting the details below in any empty row.  
+2. Create a new tag by entering the details below in an empty row.  
 
 		Name			Pizza
 		Category		Food and supply
 		Code			pizza
 
-3. Select a month sheet.
+3. Select a month sheet.  
 4. Add the tag to the registry  
 
 	From:
@@ -130,9 +123,9 @@ You can track credit card transactions and balance in a dedicated sheet.
 	Example:
 
 		Name	My prefered card
-		Code	VISA1234
+		Code	BISA1234
 
-4. On the sheet tab, select the tab _Cards_.
+4. Select the tab _Cards_.
 5. Add some credit card transactions:
 
 		April
@@ -147,9 +140,9 @@ You can track credit card transactions and balance in a dedicated sheet.
 		-23		Online shopping	2/5		VISA1234		-34.00
 		-27		Grocery shop			VISA1234		-45.00
 
-	In the example, the registries of days `-29`, `-27` and `-23` indicates that they occurred one or more months earlier (for example, in April); the card bill "closed", so the transactions go to the next bill (May).
+	In the example, the entries of days `-29`, `-27` and `-23` indicates that they occurred one or more months earlier (for example, in April); the card bill "closed", so the transactions go to the next bill (May).
 
-6. Click Add-ons > Budget n Sheets > Format registry.
+6. Click Add-ons > Budget n Sheets > Sort registry.
 
 
 
@@ -157,9 +150,9 @@ You can track credit card transactions and balance in a dedicated sheet.
 
 ## Protected sheets and ranges
 
-The basic rule is: Do **not** edit protected sheets and ranges!
+Basic rule: Do **not** edit protected sheets and ranges!
 
-### What you can do
+### Do
 
 - Hide/show sheets/columns/rows.
 - Format ranges from the menu **Format**.
@@ -167,20 +160,14 @@ The basic rule is: Do **not** edit protected sheets and ranges!
 - Expand/collapse groups of columns/rows.
 - Add/remove group of columns/rows.
 
-### What you should not do
+### Don't
 
 - Edit formulas/functions
 - Merge/unmerge cells
 - Insert/delete sheets/columns/rows
 
-### But why?
-
-Editing protected sheets and ranges can break the spreadsheet's functionality, the add-on may not work properly and [updates](Add-on-Updates-&-Maintenance#updates) to the spreadsheet can fail as well.
-
-### Workaround example
-
-You can insert a new sheet and make a cell reference to the (protected) range containing the values you want to work on.
-
+**Q:** Why shouldn't I edit protected sheets/ranges?  
+**A:** Editing protected sheets and ranges can break the spreadsheet's functionality, the add-on may not work properly; [updates](Add-on-Updates-&-Maintenance#updates) to the spreadsheet can fail as well.
 
 
 ## Formulas and accounting
