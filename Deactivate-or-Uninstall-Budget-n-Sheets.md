@@ -3,8 +3,6 @@
 This option deactivates Budget n Sheets in a spreadsheet.
 * This action cannot be undone.
 * Add-on updates and maintenance stop.
-* Spreadsheet does not change.
-* Functions work.
 
 #### Steps
 1. Click Add-ons > Budget n Sheets > Edit settings.
@@ -17,8 +15,7 @@ This option deactivates Budget n Sheets in a spreadsheet.
 
 This option removes Budget n Sheets from all spreadsheets.
 * Add-on updates and maintenance stop.
-* Spreadsheets do not change.
-* Functions are removed along with the add-on.
+* Budget n Sheets custom functions stop working.
 
 #### Steps
 1. Click Add-ons > Manage add-ons.
