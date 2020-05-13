@@ -1,12 +1,12 @@
 # General
 
 ## Financial Year
-It is not possible to change the financial year because such a change would affect formulas, calculus, dates, tools and the spreadsheet.  
+It is not possible to change the financial year because such a change would affect formulas, calculus, dates, tools, and the spreadsheet.  
 If you need a budget spreadsheet with a different financial year, build a new spreadsheet.
 
 
 ## Initial month
-This option affects formulas and calculus. For example, the average of monthly expenses is from the initial month to the past month. See [**Calculus**](https://github.com/guimspace/budget-n-sheets/wiki/Calculus) for more details.
+This option affects formulas and calculus. For example, the average monthly expenses are from the initial month to the past month. See [**Calculus**](https://github.com/guimspace/budget-n-sheets/wiki/Calculus) for more details.
 
 
 
@@ -28,6 +28,6 @@ Calendar events of the date are automatically posted in the month-sheet or Cards
 Calendar events are included in the update of the cash flow.
 
 ## Tag zeros
-Transactions and calendar events* with value 0.00 and at least one custom tag have its value replaced with the average value of the tag.
+Transactions and calendar events* with value 0.00 and at least one custom tag has its value replaced with the average value of the tag.
 
 \* - Requires a [calendar](#calendar) selected.
