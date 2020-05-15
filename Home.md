@@ -11,6 +11,7 @@
   4. [Fix account balance](Step-by-step-Introduction#4-fix-account-balance)
   5. [Add (credit) cards](Step-by-step-Introduction#5-add-credit-cards)
   6. [Basics](Step-by-step-Introduction#6-basics)
+- [Updates & Maintenance](Updates-&-Maintenance)
 
 ***
 
