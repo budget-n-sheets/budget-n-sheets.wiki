@@ -167,7 +167,7 @@ Basic rule: Do **not** edit protected sheets and ranges!
 - Insert/delete sheets/columns/rows
 
 **Q:** Why shouldn't I edit protected sheets/ranges?  
-**A:** Editing protected sheets and ranges can break the spreadsheet's functionality, the add-on may not work properly; [updates](Add-on-Updates-&-Maintenance#updates) to the spreadsheet can fail as well.
+**A:** Editing protected sheets and ranges can break the spreadsheet's functionality, the add-on may not work properly; [updates](Updates-&-Maintenance) to the spreadsheet can fail as well.
 
 
 ## Formulas and accounting
