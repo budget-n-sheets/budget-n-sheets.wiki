@@ -31,7 +31,7 @@ Read more: [Protected sheets and ranges](Step-by-step-Introduction#protected-she
 
 
 ## "Last edit was made seconds ago by anonymous"
-When the add-on makes changes to the spreadsheet, it shows as an anonymous update. The add-on never changes the sharing settings of the spreadsheet.
+Because the add-on has custom functions that are recalculated every time you open the spreadsheet, it shows as an anonymous update [1]. The add-on never changes the sharing settings of the spreadsheet.
 
 You can always review the version history to see [what's changed the file](https://support.google.com/docs/answer/190843) and [who has access](https://support.google.com/docs/answer/2494893) as well.
 
@@ -46,3 +46,8 @@ See [Deactivate or Uninstall Budget n Sheets](Deactivate-or-Uninstall-Budget-n-S
 
 ## How can I contribute?
 The add-on is free of ads and free for you to use! You can donate to the developer via [PayPal](https://sites.google.com/view/guimspace/donate).
+
+***
+
+### Reference
+1 - Google Apps Script - [Permissions and types of scripts](https://developers.google.com/apps-script/guides/services/authorization#permissions_and_types_of_scripts)
