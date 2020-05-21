@@ -43,7 +43,15 @@ Allow editors to change the settings. Editors can't change the **calendar**, **r
 
 ### Transfer admin role
 
-The admin role is always assigned to the creator of the budget spreadsheet. This role can be transferred to an editor of the spreadsheet if necessary. By transferring the admin role:
+The admin role is always assigned to the creator of the budget spreadsheet. This role can be transferred to an editor of the spreadsheet.
+
+#### My Drive
+The admin role can only be transferred to the owner of the spreadsheet.
+
+#### Shared drives (G Suite)
+The admin role can be transferred to any editor of the spreadsheet.
+
+By transferring the admin role:
 
 - You might lose the ability to change settings.
 - You can't undo this action!
