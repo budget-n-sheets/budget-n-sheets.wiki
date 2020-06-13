@@ -189,7 +189,11 @@ See [**Calculus**](Calculus).
 		Transfer from Amy to me			10.00
 
 
-## Was this helpful?
+***
 
-### - [Yes](https://docs.google.com/forms/d/e/1FAIpQLSdjdsO0D6rtyuhhBUM8fhbwyPCzpGLGVfcH9-cm3_UUwuedyA/viewform?usp=pp_url&entry.1588138887=Yes)
-### - [No](https://docs.google.com/forms/d/e/1FAIpQLSdjdsO0D6rtyuhhBUM8fhbwyPCzpGLGVfcH9-cm3_UUwuedyA/viewform?usp=pp_url&entry.1588138887=No)
+### Was this helpful?
+
+We will use the information you give us to help address technical issues and to improve the wiki.
+
+#### - [Yes](https://docs.google.com/forms/d/e/1FAIpQLSdjdsO0D6rtyuhhBUM8fhbwyPCzpGLGVfcH9-cm3_UUwuedyA/viewform?usp=pp_url&entry.1588138887=Yes)
+#### - [No](https://docs.google.com/forms/d/e/1FAIpQLSdjdsO0D6rtyuhhBUM8fhbwyPCzpGLGVfcH9-cm3_UUwuedyA/viewform?usp=pp_url&entry.1588138887=No)
