@@ -1,30 +1,15 @@
-The budget spreadsheet presents calculations of **total** and **average** for month-sheets and Tags. Both numbers are affected by the **financial year** (`yyyy`), the **initial month** (`mm`) and the current date.
+In the calculation of **averages** and **totals**, only the months from the initial month to the previous month are accounted.
 
-Both calculations use values from all months past to the current month. The value of the current month is not accounted since it is an *ongoing* value.
+As an example, say the **initial month** is February and the current month is April. Then only the values of the months February and March are accounted in the calculation of averages and totals - of any category: expenses, income, tags and cards.
 
-Table used in examples:
-
-Month | Value
-------|------
-January|2.00
-February|3.00
-March|5.00
-April|7.00
-May|11.00
-June|13.00
-July|17.00
-August|19.00
-September|23.00
-Outubro|29.00
-November|31.00
-December|37.00
-
-### Examples
-
-`yyyy-mm`|Current date|Total|Average
------|-----|-----|-----
-2019-05|2019-03|0.00|0.00
-2019-05|2019-05|0.00|0.00
-2019-05|2019-06|11.00|11.00
-2019-05|2019-08|41.00|13.67
-2019-05|2020-02|180.00|22.50
+Month | Total
+--- | ---
+January | 10.00
+**February** | **20.00**
+**March** | **30.00**
+_April_ | _23.00_
+May | 0.00
+... | ...
+December | 0.00
+**Average** | (20.00 + 30.00) / 2 = 25.00
+**Total** | 20.00 + 30.00 = 50.00
