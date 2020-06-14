@@ -1,6 +1,6 @@
 Due to the bug 69270374 with Google Sheets [1], users with multiple Google accounts signed in at once [2] on a browser may experience issues while running the add-on, mainly during the start of a new budget sheet.
 
-> **Notice** The bug 69270374 is not exclusive to add-on Budget n Sheets: it affects all add-ons installed when the user has multiple accounts signed in.
+> **Notice** The bug 69270374 is not exclusive to add-on Budget n Sheets: it affects all add-ons installed whenever the user has multiple accounts signed in.
 
 If you see the messages "Blocked by X-Frame-Options Policy" or "drive.google.com refused to connect.", you are affected by the bug. See steps below on how to mitigate the issue.
 
