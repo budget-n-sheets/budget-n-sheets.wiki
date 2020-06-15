@@ -1,6 +1,6 @@
 Use **Google Calendar** to track your billing, pay day and expenses. Sync the bill calendar with the budget sheet to automatically post the events in the sheet and to project your balance for the following days.
 
-## Try it yourself
+### Try it yourself
 
 1. [Create a new calendar](https://support.google.com/calendar/answer/37095) for bills - or use your preferred calendar.
 2. [Create an event](https://support.google.com/calendar/answer/72143):
@@ -32,7 +32,7 @@ In order to work with the add-on, an event requires at least two details: 1) the
   - Wallet
   - Account: the exact name of the account
   - Card: the code or aliases of the card
-- *Value**
+- **Value**
   - Must be of formats: `$0.00`, `-$0.00`.  
     Examples:`$1.23`, `-$1.23`, `$1234.56`, `-$1234.56`.  
     Use `,` (comma) according to your spreadsheet's locale.
