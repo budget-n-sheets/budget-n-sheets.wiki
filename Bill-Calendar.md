@@ -37,7 +37,7 @@ The details can be placed anywhere in the description, and in any order. Only th
 - **Value**
   - Must be of formats: `$0.00`, `-$0.00`.  
     Examples:`$1.23`, `-$1.23`, `$1234.56`, `-$1234.56`.  
-    Use `,` (comma) according to your spreadsheet's locale.
+  - Use `,` (comma) according to your spreadsheet's locale.
 - **Tags** (optional)
   - Must be prefixed with `#`.
   - All built-in tags are accepted: `#ign`, `#trf`, `#dp`, `#wd`, `#rct`.
