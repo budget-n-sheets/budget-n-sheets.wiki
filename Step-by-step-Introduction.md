@@ -1,3 +1,8 @@
+## Interactive Quickstart
+
+Try the new interactive quickstart with the add-on: Click **Add-ons** > **Budget n Sheets** > **Show quickstart**. For each section, you can click a play button so the add-on post and highlights an example in the spreadsheet.
+
+
 # 1. Start a budget spreadsheet
 
 > **Notice** Read [Notice to X-Frame-Options Policy](https://github.com/guimspace/budget-n-sheets/wiki/Notice-to-X-Frame-Options-Policy) if you are having issues to start a budget sheet.
