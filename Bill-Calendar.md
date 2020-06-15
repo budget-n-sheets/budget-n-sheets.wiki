@@ -42,7 +42,7 @@ In order to work with the add-on, an event requires at least two details: 1) the
 
 The details can be placed anywhere in the description, and in any order. Only the first occurrence of each detail is used. For example, if the description has multiple values formatted, the first occurrence will be used.
 
-#### Example
+### Example
 
 ```
 Title		Coffee addict
