@@ -26,7 +26,9 @@ Description:	Account Abc
 
 ## Create events
 
-In order to work with the add-on, an event requires at least two details: 1) the name of a table and 2) a value formatted, both in the description.
+In order to work with the add-on, an event requires at least two details: 1) the name of a table and 2) a value formatted, both in the description field of the event.
+
+The details can be placed anywhere in the description, and in any order. Only the first occurrence of each detail is used. For example, if the description has multiple values formatted, the first occurrence will be used.
 
 - **Table**
   - Wallet
@@ -39,8 +41,6 @@ In order to work with the add-on, an event requires at least two details: 1) the
 - **Tags** (optional)
   - Must be prefixed with `#`.
   - All built-in tags are accepted: `#ign`, `#trf`, `#dp`, `#wd`, `#rct`.
-
-The details can be placed anywhere in the description, and in any order. Only the first occurrence of each detail is used. For example, if the description has multiple values formatted, the first occurrence will be used.
 
 ### Example
 
