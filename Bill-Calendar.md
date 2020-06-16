@@ -1,9 +1,20 @@
 Use **Google Calendar** to track your bills, pay day and expenses. Sync the bill calendar with the budget sheet to automatically post the events in the sheet and to project your balance for the following days.
 
+## Set a financial calendar
+
+1. [Create a new calendar](https://support.google.com/calendar/answer/37095) for bills - or use your existing preferred calendar.
+2. In the budget sheet, click **Add-ons** > **Budget n Sheets** > **Change settings**.
+3. Under "Bill Calendar",  click "Calendar" to change to your financial calendar.
+4. Check the option "Sync calendar to cash flow".
+5. Click **Save**.
+6. Click the sheet **Cash Flow**.
+7. Select the table for the month of the event.
+8. Click **Add-ons** > **Budget n Sheets** > **Update cash flow**.
+
 ### Try it yourself
 
-1. [Create a new calendar](https://support.google.com/calendar/answer/37095) for bills - or use your preferred calendar.
-2. [Create an event](https://support.google.com/calendar/answer/72143):
+[Create an event](https://support.google.com/calendar/answer/72143):
+
 ```
 Date:           Tomorrow
 Title:		Coffeeshop
@@ -12,16 +23,8 @@ Description:	Account Abc
 		-$12.34
 ```
 
-\* - Replace `Account Abc` with the name of one of the accounts from your spreadsheet.  
-\*\* - If your spreadsheet uses a comma (`,`) as decimal separator, enter `-$12,34` instead.
-
-3. Click **Add-ons** > **Budget n Sheets** > **Change settings**.
-4. Under "Bill Calendar",  click "Calendar" to change to your financial calendar.
-5. Check the option "Sync calendar to cash flow".
-6. Click **Save**.
-7. Click the sheet **Cash Flow**.
-8. Select the table for the month of the event.
-8. Click **Add-ons** > **Budget n Sheets** > **Update cash flow**.
+> **Note** Replace `Account Abc` with the name of one of the accounts from your spreadsheet.  
+> If your spreadsheet uses a comma (`,`) as decimal separator, enter `-$12,34` instead.
 
 
 ## Create events
@@ -40,7 +43,8 @@ The details can be placed anywhere in the description, and in any order. Only th
   - Use `,` (comma) according to your spreadsheet's locale.
 - **Tags** (optional)
   - Must be prefixed with `#`.
-  - All built-in tags are accepted: `#ign`, `#trf`, `#dp`, `#wd`, `#rct`.
+  - Built-in tags are accepted: `#ign`, `#trf`, `#dp`, `#wd`, `#rct`.
+  - Tags don't have any effects in the cash flow, but they are posted in the registry along with the other details.
 
 ### Example
 
