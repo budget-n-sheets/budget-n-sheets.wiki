@@ -64,3 +64,7 @@ To mute a calendar event, add `@mute` anywhere in the description.
 ### Calendars and events not owned by you
 
 If you are not the owner of the calendar, ask the owner of the calendar to mute events when necessary.
+
+## Time zone
+
+The add-on uses the time zone of the spreadsheet. If the selected financial calendar has a different time zone, you can [change the spreadsheet's time zone](https://support.google.com/docs/answer/58515). You only need to change the time zone if the cash flow update is always missing events.
