@@ -65,9 +65,9 @@ Use the tag `#rct` along with one of the tags `#ign`, `#trf` or `#dp`.
 
 ### Make use of tools
 
-#### Sort registry
+#### Format table
 
-1. Click Add-ons > Budget n Sheets > Sort registry.
+1. Click Add-ons > Budget n Sheets > Format table.
 
 #### Update cash flow
 
@@ -147,7 +147,7 @@ You can track credit card transactions and balances in a dedicated sheet.
 
 	In the example, the entries of days `-29`, `-27` and `-23` indicates that they occurred one or more months earlier (for example, in April); the card bill "closed", so the transactions go to the next bill (May).
 
-6. Click Add-ons > Budget n Sheets > Sort registry.
+6. Click Add-ons > Budget n Sheets > Format table.
 
 
 
