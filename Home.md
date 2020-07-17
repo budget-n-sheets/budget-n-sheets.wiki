@@ -4,6 +4,7 @@
 - [Add-on Settings](Add-on-Settings)
 - [Bill Calendar](Bill-Calendar)
 - [Calculus](Calculus)
+- [Deactivate or Uninstall](Deactivate-or-Uninstall-Budget-n-Sheets)
 - [Step-by-step Introduction](Step-by-step-Introduction)
   1. [Starting a budget spreadsheet](Step-by-step-Introduction#1-start-a-budget-spreadsheet)
   2. [Registering transactions](Step-by-step-Introduction#2-registering-transactions)
