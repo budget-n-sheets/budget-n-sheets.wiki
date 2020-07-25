@@ -41,11 +41,11 @@ See [Access to your Account - What are all these permissions?](Access-to-your-Ac
 
 
 ## How do I deactivate/uninstall the add-on?
-See [Deactivate or Uninstall Budget n Sheets](Deactivate-or-Uninstall-Budget-n-Sheets).
+See [Deactivate or Uninstall](Deactivate-or-Uninstall).
 
 
 ## How can I contribute?
-The add-on is free of ads and free for you to use! You can donate to the developer via [PayPal](https://sites.google.com/view/guimspace/donate).
+Currently, I'm not accepting contributions to the code as the stable version is being developing internally. You can donate to the developer [here](https://sites.google.com/view/guimspace/donate).
 
 ***
 
