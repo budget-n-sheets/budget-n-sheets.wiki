@@ -2,7 +2,7 @@
    - [What are all these permissions?](Access-to-your-Account#what-are-all-these-permissions)
    - [Can you trust Budget n Sheets add-on?](Access-to-your-Account#can-you-trust-budget-n-sheets-add-on)
 - [Add-on Settings](Add-on-Settings)
-- [Bill Calendar](Bill-Calendar)
+- [Financial Calendar](Financial-Calendar)
 - [Calculus](Calculus)
 - [Deactivate or Uninstall](Deactivate-or-Uninstall)
 - [Release Notes](https://sites.google.com/view/guimspace/budget-n-sheets/release-notes)
