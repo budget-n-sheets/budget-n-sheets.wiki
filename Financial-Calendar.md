@@ -1,4 +1,4 @@
-Use **Google Calendar** to track your bills, pay day and expenses. Sync the bill calendar with the budget sheet to automatically post the events in the sheet and to project your balance for the following days.
+Use **Google Calendar** to track your bills, pay day and expenses. Sync the financial calendar with the budget sheet to automatically post the events in the sheet and to project your balance for the following days.
 
 ## Set a financial calendar
 
