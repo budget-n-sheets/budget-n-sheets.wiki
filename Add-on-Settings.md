@@ -9,7 +9,7 @@ If you need a budget spreadsheet with a different financial year, start a new sp
 This option affects formulas and calculus. For example, the average monthly expenses. See [**Calculus**](https://github.com/guimspace/budget-n-sheets/wiki/Calculus) for more details.
 
 
-## Bill Calendar
+## Financial Calendar
 
 ### Calendar
 Select a Google Calendar to sync its events to the spreadsheet or cash flow.
