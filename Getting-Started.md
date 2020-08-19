@@ -8,6 +8,7 @@ Visit the [G Suite Marketplace](https://gsuite.google.com/marketplace/app/budget
 
 An explanation of each permission required by the add-on can be found at ["What are all these permissions?"](Access-to-your-Account#what-are-all-these-permissions).
 
+
 ## 2. Start a budget sheet
 
 1. Create a new spreadsheet from the URL [sheets.google.com/create](https://sheets.google.com/create).
@@ -24,3 +25,10 @@ It is not possible to change the **financial year** and the number of **accounts
 
 4. Click **Build** to continue. Wait until the add-on finishes assembling your new spreadsheet.
 
+
+## 3. Play Quickstart demos
+
+Once your new budget sheet is ready, open the **Quickstart** sidebar to play demos of how to use the annotate transactions and use the add-on.
+
+1. Click **Add-ons** > **Budget n Sheets** > **More** > **Show Quickstart**.
+2. Click the *play* button to start a demo.
