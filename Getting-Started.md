@@ -50,7 +50,7 @@ The following *sign convention* is applicable across all spreadsheets and add-on
 * Enter a **positive number** when a value is **towards** you (your balance). For example income, paychecks, refunds, credit, deposits to your account, wire transfer to your account.
 * Enter a **negative number** when a value is **outwards** you (your balance). For example expenses, debits, withdrawals from your account, wire transfer from your account.
 
-The spreadsheet uses the **financial format** `(0.00)` for numbers, but you enter a negative number the usual way: with a "**-**" minus sign.
+The spreadsheet uses the **financial format** `(1.23)` for numbers, but you enter a negative number the usual way: with a "**-**" minus sign `-1.23`.
 
 
 ### Protected Sheets and Ranges
