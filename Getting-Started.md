@@ -26,7 +26,7 @@ It is not possible to change the **financial year** and the number of **accounts
 4. Click **Build** to continue. Wait until the add-on finishes assembling your new spreadsheet.
 
 
-## 3. Play Quickstart demos
+## 3. Play quickstart demos
 
 Once your new budget sheet is ready, open the **Quickstart** sidebar to play demos of how to use the annotate transactions and use the add-on.
 
