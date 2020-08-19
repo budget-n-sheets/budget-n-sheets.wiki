@@ -6,8 +6,8 @@ If you see the messages "Blocked by X-Frame-Options Policy" or "drive.google.com
 
 The following approaches are suggested to mitigate the issue:
 - Use the browser in private/incognito mode. **[recommended]**
-- Sign out all other Google accounts temporarily and sing in ONLY with the account that has the add-on installed and authorized. For more details, visit: [Use add-ons & Apps Script](https://support.google.com/docs/answer/2942256).
-- Use a spreadsheet you own to start a budget sheet. You can create a new spreadsheet from the URL [sheets.google.com/create](https://sheets.google.com/create).
+- Sign out all other Google accounts temporarily and sing in ONLY with the account that has the add-on installed and authorized.
+- Use a spreadsheet you own to start a budget sheet.
 
 
 ## References
