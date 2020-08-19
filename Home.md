@@ -4,6 +4,7 @@
 * [Getting Started](Getting-Started#getting-started)
   * [Install the add-on](Getting-Started#1-install-the-add-on)
   * [Start a budget sheet](Getting-Started#2-start-a-budget-sheet)
+  * [Play quickstart demos](Getting-Started#3-play-quickstart-demos)
 - [Add-on Settings](Add-on-Settings)
 - [Financial Calendar](Financial-Calendar)
 - [Calculus](Calculus)
