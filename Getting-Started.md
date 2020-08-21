@@ -21,7 +21,7 @@ Spec | Description
 ----|----
 **Financial year** | The budget spreadsheet is yearly, and you will be annotating only transactions of the same year.
 **Initial month** | The starting month to start annotating transactions in the spreadsheet. You can change this later if necessary.
-**Accounts** | Choose the number of accounts and name each account. An **Account**, in most cases, represents a bank account. It has its own table where you annotate payments, with a debit card for example, and bank transactions like wire transfer, withdrawal, and deposits.
+**Accounts** | Choose the number of accounts and name each account. An **Account**, in most cases, represents a bank account. Each account has its own table where you annotate payments and bank transactions (like wire transfer, withdrawal, and deposits).
 
 It is not possible to change the **financial year** and the number of **accounts** later. But don't worry: start a new budget spreadsheet whenever necessary.
 
