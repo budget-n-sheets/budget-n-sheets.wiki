@@ -54,9 +54,9 @@ day | description | value | tags
 11 | Pizza | MC1234 | -10,00 | #pizza
 13 | Online shopping | MC1234O | -10,00
 
-### Refunds
-
 Here, `MC1234` is the code of a card, and `MC1234O` is its alias. A credit card refund goes like this:
+
+### Refunds
 
 day | description | value | tags
 --|--|--|--
