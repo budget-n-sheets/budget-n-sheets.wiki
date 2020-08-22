@@ -36,7 +36,7 @@ Once your new budget sheet is ready, open the **Quickstart** sidebar to play dem
 2. Click the *play* button to start a demo.
 
 
-## 4. Budget n Sheets Basics
+## 4. The Basics
 
 ### Decimal Separator
 
