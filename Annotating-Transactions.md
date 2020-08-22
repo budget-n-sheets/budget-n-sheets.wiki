@@ -6,6 +6,8 @@ There are two places where you will be annotating transactions: in the monthly s
 ## Cash and (Bank) Account
 In the monthly sheets, payments in cash go in the **Wallet** table, and bank transactions go in the respective account table.
 
+### Expenses
+
 Annotate your first expense:
 
 day | description | value | tags
@@ -13,6 +15,8 @@ day | description | value | tags
 11 | Pizza | -10.00 | #pizza
 
 Here, `#pizza` is a tag. Read more about tags at [Using Tags].
+
+### Ignore a Value
 
 Now, imagine the pizza total was `-40.00` and you paid your friends' share - while they will be refunding you later. Enter the following in the table:
 
@@ -43,10 +47,14 @@ Use the tag `#rct` to mark an entry as income. If the entry is within an account
 
 Credit card payments and refunds go in the **Cards** sheet. Before registering transactions, you need to [add a **Card**] for each credit card. Each **Card** is identified by its code.
 
+### Payments
+
 day | description | value | tags
 --|--|--|--
 11 | Pizza | MC1234 | -10,00 | #pizza
 13 | Online shopping | MC1234O | -10,00
+
+### Refunds
 
 Here, `MC1234` is the code of a card, and `MC1234O` is its alias. A credit card refund goes like this:
 
