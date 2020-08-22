@@ -10,7 +10,7 @@
     * [Plus and Minus Signs](Getting-Started#plus-and-minus-signs)
     * [Protected Sheets and Ranges](Getting-Started#protected-sheets-and-ranges)
 * [Using Budget n Sheets](Using-Budget-n-Sheets)
-  * [Annotating Transactions](Annotating-Transactions)
+  * [Annotating Transactions](Annotating-Transactions#annotating-transactions)
     * [Cash and Bank Account](Annotating-Transactions#cash-and-bank-account)
     * [Credit Card](Annotating-Transactions#credit-card)
 * [Add-on Settings](Add-on-Settings)
