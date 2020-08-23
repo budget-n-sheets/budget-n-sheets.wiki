@@ -13,7 +13,7 @@
   * [Annotating Transactions](Annotating-Transactions#annotating-transactions)
     * [Cash and Bank Account](Annotating-Transactions#cash-and-bank-account)
     * [Credit Card](Annotating-Transactions#credit-card)
-* [Add-on Settings](Add-on-Settings)
+  * [Changing Settings](Changing-Settings)
 * [Financial Calendar](Financial-Calendar)
 * [Calculus](Calculus)
 * [Deactivate or Uninstall](Deactivate-or-Uninstall)
