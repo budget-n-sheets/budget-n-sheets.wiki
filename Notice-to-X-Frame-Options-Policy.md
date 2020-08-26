@@ -6,7 +6,7 @@ Due to the bug 69270374 with Google Sheets [1], users with multiple Google accou
 
 If you see the messages "Blocked by X-Frame-Options Policy" or "drive.google.com refused to connect.", you are affected by the bug. **To mitigate the issue, use the browser in private/incognito mode**, and try again.
 
-The following are alternative approaches suggested to mitigate the issue:
+The following are alternatives to mitigate the issue:
 - Sign out all other Google accounts temporarily and sing in ONLY with the account that has the add-on installed and authorized.
 - Use a spreadsheet you own to start a budget sheet.
 
