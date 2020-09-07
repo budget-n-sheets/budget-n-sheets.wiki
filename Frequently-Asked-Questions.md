@@ -1,12 +1,18 @@
+### Add-on
 * [Why is my add-on not updating?](#why-is-my-add-on-not-updating)
 * [Is it free to use/ad-free/open source?](#is-it-free-to-usead-freeopen-source)
+* [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
+
+### Spreadsheet
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
 * [Why is this range/sheet protected?](#why-is-this-rangesheet-protected)
 * [What is "Last edit was made seconds ago by anonymous"?](#last-edit-was-made-seconds-ago-by-anonymous)
+
+### Privacy
 * [What are all these permissions?](#what-are-all-these-permissions)
-* [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
 * [How can I contribute?](#how-can-i-contribute)
 
+***
 
 ## Why is my add-on not updating?
 When a new version of the add-on is released, it is necessary to re-open the spreadsheet in order to allow the add-on to be updated. After updating the add-on, there may be changes to be applied to the spreadsheet: those are applied automatically, but you can manually start the update by clicking **Add-ons > Budget n Sheets > About the add-on**. You will see the dialog "About the add-on" when the changes are done.
