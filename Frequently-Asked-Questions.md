@@ -2,6 +2,7 @@
 * [Why is my add-on not updating?](#why-is-my-add-on-not-updating)
 * [Is it free to use/ad-free/open source?](#is-it-free-to-usead-freeopen-source)
 * [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
+* ["You do not have access to perform that action."]()
 
 ### Spreadsheet
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
@@ -48,6 +49,14 @@ See [Access to your Account - What are all these permissions?](Access-to-your-Ac
 
 ## How do I deactivate/uninstall the add-on?
 See [Deactivate or Uninstall](Deactivate-or-Uninstall).
+
+
+## "You do not have access to perform that action."
+
+The error message _"You do not have access to perform that action. Please ask the owner of this item to grant access to you."_ is showed under two circumstances:
+
+1. The user doesn't have the add-on installed and authorized. Simply install and authorize the add-on to fix the error message. Notice that if the user is an editor of the spreadsheet, [group roles](https://github.com/guimspace/budget-n-sheets/wiki/Changing-Settings#group) come in place.
+2. The user has [multiple Google accounts signed in at once](https://support.google.com/accounts/answer/1721977). In this instance, it is recommended the user use the browser in incognito/private mode. Read more [here](https://github.com/guimspace/budget-n-sheets/wiki/Notice-to-X-Frame-Options-Policy).
 
 
 ## How can I contribute?
