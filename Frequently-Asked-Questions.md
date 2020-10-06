@@ -2,7 +2,7 @@
 * [Why is my add-on not updating?](#why-is-my-add-on-not-updating)
 * [Is it free to use/ad-free/open source?](#is-it-free-to-usead-freeopen-source)
 * [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
-* ["You do not have access to perform that action."]()
+* ["You do not have access to perform that action."](#you-do-not-have-access-to-perform-that-action)
 
 ### Spreadsheet
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
