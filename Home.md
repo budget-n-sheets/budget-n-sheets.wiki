@@ -14,6 +14,7 @@
     * [Cash and Bank Account](Annotating-Transactions#cash-and-bank-account)
     * [Credit Card](Annotating-Transactions#credit-card)
   * [Changing Settings](Changing-Settings)
+  * [Admin and Editors Roles](Admin-and-Editors-Roles)
 * [Financial Calendar](Financial-Calendar)
 * [Calculus](Calculus)
 * [Deactivate or Uninstall](Deactivate-or-Uninstall)
