@@ -4,6 +4,9 @@
 See below for an explanation of permissions as listed in [Apps with access to your account](https://myaccount.google.com/permissions):
 
 
+### Google Drive
+Allows the add-on to load the Google Picker and show you text files owned by you. This is used to restore a backup.
+
 ### Google Calendar
 Calendar permission allows the add-on the see calendar events and syncs those with the cash flow.
 
