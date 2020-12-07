@@ -18,7 +18,7 @@
 * [Financial Calendar](Financial-Calendar)
 * [Calculus](Calculus)
 * [Deactivate or Uninstall](Deactivate-or-Uninstall)
-* [Release Notes](https://sites.google.com/view/guimspace/budget-n-sheets/release-notes)
+* [Release Notes](https://www.budgetnsheets.com/release-notes)
 * [Updates & Maintenance](Updates-&-Maintenance)
 
 ***
