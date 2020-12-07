@@ -15,6 +15,7 @@
     * [Credit Card](Annotating-Transactions#credit-card)
   * [Changing Settings](Changing-Settings)
   * [Admin and Editors Roles](Admin-and-Editors-Roles)
+* [Backup and Restore](Backup-and-Restore)
 * [Financial Calendar](Financial-Calendar)
 * [Calculus](Calculus)
 * [Deactivate or Uninstall](Deactivate-or-Uninstall)
