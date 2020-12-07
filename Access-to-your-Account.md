@@ -32,8 +32,6 @@ The add-on is open-source, so every [change committed](https://github.com/guimsp
 
 There is no intention _ever_ to [monetize](Frequently-Asked-Questions#how-do-you-profit) the add-on. It started as a personal project and it remains the same, so there is no interest in data mining.
 
-\* - The full commit history will be pushed to the master repository once the version is released 1.0.0.
-
 ## References
 - [Google Account - Security](https://myaccount.google.com/security)
     - [Apps with access to your account](https://myaccount.google.com/permissions)
