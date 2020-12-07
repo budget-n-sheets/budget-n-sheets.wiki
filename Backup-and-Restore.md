@@ -18,6 +18,13 @@ Important notes regarding your backup file:
 * The backup file is **NOT encrypted**! [Secure your Google Account](https://myaccount.google.com/security-checkup).
 * The backup is a text file, and changing its content can impact the integrity and corrupt it.
 
+### Error message "Something went wrong. Try again later."
+The error message "Something went wrong. Try again later." is displayed in the following conditions:
+* Add-on is not active in the budget spreadsheet.
+* User is not the [admin](Admin-and-Editors-Roles).
+* Add-on is not up to date.
+* User exhausted its [daily quota of Google Services](https://developers.google.com/apps-script/guides/services/quotas).
+
 
 ## Restore
 You can restore a backup as long as you are the owner of the spreadsheet. You can restore backups in new budget spreadsheets.
