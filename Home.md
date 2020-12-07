@@ -25,5 +25,5 @@
 
 * [Budget n Sheets Forum](https://groups.google.com/d/forum/add-on-budget-n-sheets-forum)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
-* [Privacy Policy](https://sites.google.com/view/guimspace/budget-n-sheets/privacy-policy)
-* [Terms of service](https://sites.google.com/view/guimspace/budget-n-sheets/terms-of-service)
+* [Privacy Policy](https://www.budgetnsheets.com/privacy-policy)
+* [Terms of service](https://www.budgetnsheets.com/terms-of-service)
