@@ -28,7 +28,7 @@ Allows the add-on to import the Budget n Sheets template and build your budget s
 
 ## Can you trust Budget n Sheets add-on?
 
-The add-on is open-source, so every [change committed](https://github.com/guimspace/budget-n-sheets/commits/master) to the code is in full public view*.
+The add-on is open-source, so every [change committed](https://github.com/guimspace/budget-n-sheets/commits/master) to the code is in full public view.
 
 There is no intention _ever_ to [monetize](Frequently-Asked-Questions#how-do-you-profit) the add-on. It started as a personal project and it remains the same, so there is no interest in data mining.
 
