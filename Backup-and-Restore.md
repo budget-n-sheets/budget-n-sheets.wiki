@@ -1,7 +1,7 @@
 # Backup and Restore
 You can back up transactions, tags, cards, and settings to your Gmail and save to your Google Drive. You can restore your backed-up information to a new spreadsheet.
 
-**Important:** Only [admins](Admin-and-Editors-Roles) are allowed to back up data and settings.
+**Important:** Only [admins](Admin-and-Editors-Roles) can back up data and settings.
 
 ### What gets backed up
 * Jan, ..., Dec transactions
