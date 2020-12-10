@@ -12,6 +12,7 @@ A backup contains the following information:
 
 **Important notes regarding your backup:**
 * The backup file is **NOT encrypted**! [Secure your Google Account](https://myaccount.google.com/security-checkup).
+* The size of the backup varies by spreadsheet and settings.
 * The backup is a text file, and changing its content can impact the integrity and corrupt it.
 
 
