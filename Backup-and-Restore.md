@@ -3,12 +3,12 @@ You can back up transactions, tags, cards, and settings to your Gmail and save t
 
 **Important:** Only [admins](Admin-and-Editors-Roles) are allowed to back up data and settings.
 
-A backup contains the following information:
-* transactions from Jan, ..., Dec,
-* transactions from Cards,
-* all your tags from Tags,
-* accounts and cards information,
-* add-on settings.
+### What gets backed up
+* Jan, ..., Dec transactions
+* Cards transactions
+* Tags
+* Accounts and Cards
+* Add-on settings
 
 **Important notes regarding your backup:**
 * The backup file is **NOT encrypted**! [Secure your Google Account](https://myaccount.google.com/security-checkup).
