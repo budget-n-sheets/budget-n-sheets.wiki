@@ -1,6 +1,6 @@
 # Admin and Editors Roles
 
-> Admin and Editors Roles only applies to budget spreadsheets that are [shared with other people](https://support.google.com/docs/answer/2494822).
+> Admin and Editors Roles only applies to budget spreadsheets that are [shared with people](https://support.google.com/docs/answer/2494822).
 
 The roles define the level of permission an editor of a budget spreadsheet has with the add-on. For example, the add-on can be [deactivated](Deactivate-or-Uninstall) only by the admin.
 
