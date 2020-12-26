@@ -33,7 +33,7 @@ See [Deactivate or Uninstall](Deactivate-or-Uninstall).
 The error message _"You do not have access to perform that action. Please ask the owner of this item to grant access to you."_ is showed under two circumstances:
 
 1. The user doesn't have the add-on installed and authorized. Simply install and authorize the add-on to fix the error message. Notice that if the user is an editor of the spreadsheet, [group roles](Changing-Settings#group) come in place.
-2. The user has [multiple Google accounts signed in at once](https://support.google.com/accounts/answer/1721977). In this instance, it is recommended the user use the browser in incognito/private mode. Read more [here](https://www.budgetnsheets.com/notice-to-x-frame-options-policy).
+2. The user has [multiple Google accounts signed in at once](https://support.google.com/accounts/answer/1721977). In this instance, it is recommended the user use the browser in incognito/private mode. Read more [here](https://www.budgetnsheets.com/notice-to-x-frame).
 
 
 
