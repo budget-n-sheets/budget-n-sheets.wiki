@@ -6,6 +6,7 @@
 
 ### Spreadsheet
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
+* [My spreadsheet isn't calculating]
 * [Why is this range/sheet protected?](#why-is-this-rangesheet-protected)
 * [What is "Last edit was made seconds ago by anonymous"?](#last-edit-was-made-seconds-ago-by-anonymous)
 
@@ -40,6 +41,11 @@ The error message _"You do not have access to perform that action. Please ask th
 ## My spreadsheet takes several seconds to calculate or load
 1. Click **File** > **Spreadsheet settings** > **Calculation**.
 2. Choose settings for **Recalculation**: On change and every hour.
+
+
+## My spreadsheet isn't calculating
+1. Select the tab for the respective month where formulas are not updating.
+2. Click **Add-ons** > **Budget n Sheets** > **More** > **Resume month**.
 
 
 ## Why is this range/sheet protected?
