@@ -6,7 +6,7 @@
 
 ### Spreadsheet
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
-* [My spreadsheet isn't calculating]
+* [My spreadsheet isn't calculating](#my-spreadsheet-isnt-calculating)
 * [Why is this range/sheet protected?](#why-is-this-rangesheet-protected)
 * [What is "Last edit was made seconds ago by anonymous"?](#last-edit-was-made-seconds-ago-by-anonymous)
 
