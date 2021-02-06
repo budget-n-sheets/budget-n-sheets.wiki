@@ -45,7 +45,7 @@ Use the tag `#rct` to mark an entry as income. If the entry is within an account
 
 ## Credit Card
 
-Credit card payments and refunds go in the **Cards** sheet. Before registering transactions, you need to [add a **Card**] for each credit card. Each **Card** is identified by its code.
+Credit card payments and refunds go in the **Cards** sheet. Before registering transactions, you need to [add a **Card**](Accounts-and-Cards#add-card) for each credit card. Each **Card** is identified by its code.
 
 ### Payments
 
