@@ -5,10 +5,10 @@ See below for an explanation of permissions as listed in [Apps with access to yo
 
 
 ### Google Drive
-Allows the add-on to load the Google Picker and show you text files owned by you. This is used to restore a backup.
+Allows the add-on to load the Google Picker and show files owned by you. This is used to [restore a backup](Backup-and-Restore).
 
 ### Google Calendar
-Calendar permission allows the add-on the see calendar events and syncs those with the cash flow.
+Calendar permission allows the add-on the view calendar events and sync with the cash flow.
 
 ### Google Docs
 Allows the add-on to import the Budget n Sheets template and build your budget spreadsheet. It also allows the add-on to format the spreadsheet and apply updates to the layout.
@@ -19,11 +19,11 @@ Allows the add-on to import the Budget n Sheets template and build your budget s
 * **View your email address:** See below.
 
 ### Additional access
-* **Send email as you:** Allows the add-on to send an email as you to you when it needs you to re-authorize it to run on your behalf.
+* **Send email as you:** Allows the add-on to send an email *as you to you* when you request a backup of your budget spreadsheet.
 
 * **Allow this application to run when you are not present:** Allows the add-on to execute [routine maintenance and updates](Updates-&-Maintenance), and format the spreadsheet.
 
-* **Display and run third-party web content in prompts and sidebars inside Google applications:** Allows the add-on to display [Material Icons](https://material.io/) and [jQuery](https://jquery.com/).
+* **Display and run third-party web content in prompts and sidebars inside Google applications:** Allows the add-on to display [Material Icons](https://material.io/) and load [jQuery](https://jquery.com/).
 
 
 ## Can you trust Budget n Sheets add-on?
