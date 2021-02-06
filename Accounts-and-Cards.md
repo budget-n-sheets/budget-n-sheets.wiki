@@ -38,7 +38,7 @@ Detail | Description
 -------|------------
 Name | Name your card for easy identification.
 Code | This combination of letters and numbers that you create is used in the column **card**.
-Aliases (optional) | Aliases are used for better sorting of transactions that belong to the same card. See practical examples below.
+Aliases (optional) | Aliases are used for better sorting of transactions that belong to the same card. See practical [examples](examples-tips-and-tricks) below.
 Credit limit | The spreadsheet will try to calculate how much of the card's credit limit the transactions have consumed to far.
 
 ## Add Card
