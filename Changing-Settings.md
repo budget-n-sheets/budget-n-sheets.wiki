@@ -59,4 +59,4 @@ This can fix issues related to the add-on's automatic [update and maintenance](U
 
 ## Backup
 
-##### Coming soon.
+See [Backup and Restore](Backup-and-Restore).
