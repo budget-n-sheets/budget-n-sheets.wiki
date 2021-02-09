@@ -25,7 +25,7 @@ You need to make a password to encrypt your backup. Your password must contain:
 
 ## Back up data and settings
 
-1. Click **Add-ons** > **Budget n Sheets** > **Change settings** > **Backup**.
+1. Click **Budget n Sheets** > **Change settings** > **Backup**.
 2. Click **Back up now** to create a backup.
 3. Make a new password when asked.
 
@@ -44,7 +44,7 @@ The error message is displayed when:
 To restore a backed-up budget spreadsheet to a new spreadsheet, follow the steps:
 1. [Save](https://support.google.com/mail/answer/30719) or [upload](https://support.google.com/drive/answer/2424368) your backup to your Google Drive account.
 2. Create a new spreadsheet from the URL [sheets.google.com/create](https://sheets.google.com/create).
-3. Click **Add-ons** > **Budget n Sheets** > **Start budget sheet**.
+3. Click **Budget n Sheets** > **Start budget sheet**.
 4. In **Let's get started**, select **Restore your data**.
 5. In **Restore from backup** screen, click **Select backup**.
 6. Use Google Picker to locate and select the backup. 
