@@ -1,17 +1,19 @@
 # Access to your Account
 
 ## What are all these permissions?
-See below for an explanation of permissions as listed in [Apps with access to your account](https://myaccount.google.com/permissions):
+To review all the permissions given to Budget n Sheets ("BnS"), visit [Apps with access to your account](https://myaccount.google.com/permissions).
 
+
+### Google Calendar
+#### See, edit, share, and permanently delete all the calendars you can access using Google Calendar
+Access to your Calendar allows BnS to sync bills and financial events with the budget spreadsheet. It also allows BnS to create examples of events in the Quickstart.
+
+### Google Docs
+#### See, edit, create, and delete your spreadsheets in Google Drive
+Allows BnS to build the budget spreadsheet, sort data, update the layout, and keep tabs organized. It also allows BnS to see your others budget spreadsheets so you can [start a new one by copying the data](https://www.budgetnsheets.com/release-notes#h.10j2nj6cp4hw). BnS doesn't create or delete spreadsheets in your Google Drive.
 
 ### Google Drive
 Allows the add-on to load the Google Picker and show files owned by you. This is used to [restore a backup](Backup-and-Restore).
-
-### Google Calendar
-Calendar permission allows the add-on the view calendar events and sync with the cash flow.
-
-### Google Docs
-Allows the add-on to import the Budget n Sheets template and build your budget spreadsheet. It also allows the add-on to format the spreadsheet and apply updates to the layout.
 
 
 ### Basic account info
