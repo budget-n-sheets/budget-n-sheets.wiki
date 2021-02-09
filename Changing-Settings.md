@@ -36,7 +36,7 @@ This can fix issues related to the add-on [update and maintenance](Updates-&-Mai
 ## Add-on Admin
 
 ### Transfer add-on admin role
-Transfers the role of add-on administrator in the budget spreadsheet to the new owner (or another editor in Shared Drives).
+Transfers the role of add-on administrator in the budget spreadsheet to the new owner (or another editor in Shared Drives).  
 See [Admin Role](Admin-Role).
 
 
@@ -44,5 +44,5 @@ See [Admin Role](Admin-Role).
 # Backup
 
 ## Back up data & settings
-
+Starts a session to back up the budget spreadsheet data and settings.  
 See [Backup and Restore](Backup-and-Restore).
