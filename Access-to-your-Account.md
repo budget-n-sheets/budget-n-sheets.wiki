@@ -13,19 +13,24 @@ Access to your Calendar allows BnS to sync bills and financial events with the b
 Allows BnS to build the budget spreadsheet, sort data, update the layout, and keep tabs organized. It also allows BnS to see your others budget spreadsheets so you can [start a new one by copying the data](https://www.budgetnsheets.com/release-notes#h.10j2nj6cp4hw). BnS doesn't create or delete spreadsheets in your Google Drive.
 
 ### Google Drive
-Allows the add-on to load the Google Picker and show files owned by you. This is used to [restore a backup](Backup-and-Restore).
+#### See and download all your Google Drive files
+Allows BnS to load [Google Picker](https://developers.google.com/picker) and list the files owned by you. This is used to start a new budget spreadsheet by [restoring data and settings from a backup](Backup-and-Restore).
 
 
 ### Basic account info
-* **Associate you with your personal info on Google:** See below.
-* **View your email address:** See below.
+#### Associate you with your personal info on Google
+#### View your email address
+Allows BnS to check if the user using the add-on is also the owner of the spreadsheet when starting a new budget spreadsheet. It also allows BnS to check if the user is [the admin of the budget spreadsheet](Admin-Role).
 
 ### Additional access
-* **Send email as you:** Allows the add-on to send an email *as you to you* when you request a backup of your budget spreadsheet.
+#### Allow this application to run when you are not present
+Allows BnS to do [routine maintenance and updates](Updates-&-Maintenance) on a daily, weekly, or monthly basis. It also allows BnS to load faster when you open the spreadsheet.
 
-* **Allow this application to run when you are not present:** Allows the add-on to execute [routine maintenance and updates](Updates-&-Maintenance), and format the spreadsheet.
+#### Send email as you
+Allows BnS to send the backup file to you when requested. By sending emails *as you to yourself*, BnS (thus the users) doesn't rely on third-party service to do the same job.
 
-* **Display and run third-party web content in prompts and sidebars inside Google applications:** Allows the add-on to display [Material Icons](https://material.io/) and load [jQuery](https://jquery.com/).
+#### Display and run third-party web content in prompts and sidebars inside Google applications
+Allows BnS to use [Material Icons](https://material.io/) and [jQuery](https://jquery.com/).
 
 
 ## Can you trust Budget n Sheets add-on?
