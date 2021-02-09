@@ -3,7 +3,7 @@ You can back up transactions, tags, cards, and settings to your Gmail and save t
 
 The size of the backup varies by spreadsheet and settings.
 
-**Notice** You need to be an [admin](Admin-and-Editors-Roles) of the budget spreadsheet to back up the data and settings.
+**Notice** You need to be an [admin](Admin-Role) of the budget spreadsheet to back up the data and settings.
 
 ### What gets backed up
 * Jan, ..., Dec transactions
@@ -35,7 +35,7 @@ The backup file is sent to your email address.
 ### "Something went wrong. Try again later."
 The error message is displayed when:
 * The add-on is not installed in the spreadsheet.
-* User is not the [admin](Admin-and-Editors-Roles).
+* User is not the [admin](Admin-Role).
 * Add-on is not up to date.
 * User exhausted its [daily quota of Google Services](https://developers.google.com/apps-script/guides/services/quotas).
 
