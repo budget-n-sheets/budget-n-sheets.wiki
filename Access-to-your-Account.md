@@ -27,7 +27,7 @@ Allows BnS to check if the user using the add-on is also the owner of the spread
 Allows BnS to do [routine maintenance and updates](Updates-&-Maintenance) on a daily, weekly, or monthly basis. It also allows BnS to load faster when you open the spreadsheet.
 
 #### Send email as you
-Allows BnS to send the backup file to you when requested. By sending emails *as you to yourself*, BnS (thus the users) doesn't rely on third-party service to do the same job.
+Allows BnS to send the backup file to you when requested. By sending emails *as you to yourself*, BnS (thus the users) doesn't rely on third-party service to do the same job. **This doesn't give BnS permission to see or edit your emails.**
 
 #### Display and run third-party web content in prompts and sidebars inside Google applications
 Allows BnS to use [Material Icons](https://material.io/) and [jQuery](https://jquery.com/).
