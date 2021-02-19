@@ -1,6 +1,6 @@
 # Annotating Transactions
 
-There are two places where you will be annotating transactions: in the monthly sheets **Jan**, **Feb**, ..., **Dec**, and in **Cards**. Transactions with cash or via bank account goes in the monthly sheets. And transactions via credit cards go in the **Cards** sheet.
+There are two places where you will be annotating transactions: in the monthly sheets **Jan**, **Feb**, ..., **Dec**, and in **Cards**. Transactions with cash or via bank account go in the monthly sheets. And transactions via credit cards go in the **Cards** sheet.
 
 
 ## Cash and (Bank) Account
