@@ -1,3 +1,4 @@
+* [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Access to your Account](Access-to-your-Account)
   * [What are all these permissions?](Access-to-your-Account#what-are-all-these-permissions)
   * [Can you trust Budget n Sheets add-on?](Access-to-your-Account#can-you-trust-budget-n-sheets-add-on)
@@ -21,6 +22,5 @@
 ***
 
 * [Budget n Sheets Forum](https://groups.google.com/d/forum/add-on-budget-n-sheets-forum)
-* [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Privacy Policy](https://www.budgetnsheets.com/privacy-policy)
 * [Terms of service](https://www.budgetnsheets.com/terms-of-service)
