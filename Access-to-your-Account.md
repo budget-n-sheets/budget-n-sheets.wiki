@@ -1,6 +1,4 @@
-# Access to your Account
-
-## What are all these permissions?
+# What are all these permissions?
 To review all the permissions given to Budget n Sheets ("BnS"), visit [Apps with access to your account](https://myaccount.google.com/permissions).
 
 
@@ -32,8 +30,9 @@ Allows BnS to send the backup file to you when requested. By sending emails *as 
 #### Display and run third-party web content in prompts and sidebars inside Google applications
 Allows BnS to use [Material Icons](https://material.io/) and [jQuery](https://jquery.com/).
 
+***
 
-## Can you trust Budget n Sheets add-on?
+# Can you trust Budget n Sheets add-on?
 
 The add-on is open-source, so every [change committed](https://github.com/guimspace/budget-n-sheets/commits/master) to the code is in full public view.
 
@@ -42,5 +41,7 @@ There is no intention _ever_ to [monetize](Frequently-Asked-Questions#how-do-you
 ## References
 - [Google Account - Security](https://myaccount.google.com/security)
     - [Apps with access to your account](https://myaccount.google.com/permissions)
-- [Third-party sites & apps with access to your account](https://support.google.com/accounts/answer/3466521)
-- [Use add-ons & Apps Script](https://support.google.com/docs/answer/2942256)
+- Google Account Help
+  - [Manage third-party apps & services with access to your account](https://support.google.com/accounts/answer/3466521)
+- Docs Editor Help
+  - [Use add-ons, Apps Script & AppSheet](https://support.google.com/docs/answer/2942256)
