@@ -13,11 +13,13 @@ It is recommended to transfer the admin role when the current admin:
 - is no longer the owner of spreadsheet.
 - is going to lose access to the spreadsheet.
 
-By losing access to or ownership of the budget spreadsheet, neither the new owner nor the other editors will have permission to change the add-on settings, update the add-on, or deactivate the add-on, thus limiting the usability of the add-on.
+If the admin fails to transfer the role, then neither the new owner nor the other editors will have the required permission to change the add-on settings, update the add-on, or deactivate the add-on.
 
 ### How to transfer the role
 
 You can transfer the admin role to the new owner of the spreadsheet only. For budget spreadsheets within a Shared Drive, skip step 1.
+
+**Notice** This action cannot be undone.
 
 1. Transfer the ownership of the spreadsheet to the user intended to be the new admin.  
   Skip step 1. if the budget spreadsheet is within a Shared Drive.
