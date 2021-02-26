@@ -14,12 +14,9 @@
     * [Cash and Bank Account](Annotating-Transactions#cash-and-bank-account)
     * [Credit Card](Annotating-Transactions#credit-card)
   * [Changing Settings](Changing-Settings)
+  * [Financial Calendar](Financial-Calendar)
 * [Backup and Restore](Backup-and-Restore)
-* [Financial Calendar](Financial-Calendar)
-* [Calculus](Calculus)
 * [Deactivate or Uninstall](Deactivate-or-Uninstall)
-* [Release Notes](https://www.budgetnsheets.com/release-notes)
-* [Updates & Maintenance](Updates-&-Maintenance)
 
 ***
 
