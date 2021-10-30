@@ -5,10 +5,10 @@ This option deactivates Budget n Sheets in a spreadsheet.
 * Add-on updates and maintenance stop.
 
 #### Steps
-1. Click Add-ons > Budget n Sheets > Edit settings.
-2. In the section **Advanced**, click _Show_.
-3. Click on the button **Deactivate**.
-4. Enter the code to confirm and click **OK**.
+1. Click Add-ons > Budget n Sheets > More > Deactivate the add-on.
+2. Click *Yes* to confirm deactivation.
+
+For privacy reasons, you can't start a new budget spreadsheet in the same spreadsheet.
 
 
 # Uninstall
