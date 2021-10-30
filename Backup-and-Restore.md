@@ -12,14 +12,7 @@ The size of the backup varies by spreadsheet and settings.
 * Accounts and Cards
 * Add-on settings
 
-You need to make a password to encrypt your backup. Your password must contain:
-
-- At least 12 characters long
-- At least one lowercase letter
-- At least one uppercase letter
-- At least one number
-- At least one symbol  
-  The allowed symbols are: ~ ! @ # $ % ^ * - _ = + [ { ] } / ; : , . ?
+You need to make a password to encrypt your backup.
 
 **If you lose your password, you will not be able to restore the backup.**
 
@@ -27,7 +20,7 @@ You need to make a password to encrypt your backup. Your password must contain:
 
 1. Click **Budget n Sheets** > **Change settings** > **Backup**.
 2. Click **Back up now** to create a backup.
-3. Make a new password when asked.
+3. Enter a strong password when asked.
 
 The backup file is sent to your email address.
 
