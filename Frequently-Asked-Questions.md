@@ -23,7 +23,7 @@
 ### Why is my add-on not updating?
 When a new version of the add-on is released, it is necessary to re-open the spreadsheet in order to allow the add-on to be updated. After updating the add-on, there may be changes to be applied to the spreadsheet: those are applied automatically, but you can manually start the update by clicking **Add-ons > Budget n Sheets > About the add-on**. You will see the dialog "About the add-on" when the changes are done.
 
-If you keep seeing the message "Please re-open the spreadsheet to update the add-on.", wait a few minutes to try again, or [report a problem](https://forms.gle/sVzBD4345hWh5gYB8).
+If you keep seeing the message "Please re-open the spreadsheet to update the add-on.", wait a few minutes to try again, or [report a problem](https://www.budgetnsheets.com/contact).
 
 
 ### Is it free to use/ad-free/open source?
