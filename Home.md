@@ -18,9 +18,3 @@
   * [Financial Calendar](Financial-Calendar)
 * [Backup and Restore](Backup-and-Restore)
 * [Deactivate or Uninstall](Deactivate-or-Uninstall)
-
-***
-
-* [Budget n Sheets Forum](https://groups.google.com/d/forum/add-on-budget-n-sheets-forum)
-* [Privacy Policy](https://www.budgetnsheets.com/privacy-policy)
-* [Terms of service](https://www.budgetnsheets.com/terms-of-service)
