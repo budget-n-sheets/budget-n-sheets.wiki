@@ -14,7 +14,7 @@ day | description | value | tags
 --|--|--|--
 11 | Pizza | -10.00 | #pizza
 
-Here, `#pizza` is a tag. Read more about tags at [Using Tags].
+Here, `#pizza` is a tag.
 
 ### Ignore a Value
 
