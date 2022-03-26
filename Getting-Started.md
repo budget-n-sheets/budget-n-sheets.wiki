@@ -4,7 +4,7 @@ Budget n Sheets is an add-on to create budget spreadsheets where you can annotat
 
 ## 1. Install the Add-on
 
-Visit the [G Suite Marketplace](https://gsuite.google.com/marketplace/app/budget_n_sheets/628594713587) and click **Install** to obtain the Budget n Sheets add-on.
+Visit the [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/budget_n_sheets/628594713587) and click **Install** to obtain the Budget n Sheets add-on.
 
 An explanation of each permission required by the add-on can be found at ["What are all these permissions?"](Access-to-your-Account#what-are-all-these-permissions).
 
