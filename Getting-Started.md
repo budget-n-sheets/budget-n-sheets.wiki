@@ -11,7 +11,7 @@ An explanation of each permission required by the add-on can be found at ["What 
 
 ## 2. Start a Budget Sheet
 
-> **Notice** If the "Start budget sheet" dialog doesn't display correctly, read [Notice to X-Frame-Options Policy](https://www.budgetnsheets.com/notice-to-x-frame).
+> **Notice** If the "Start budget sheet" dialog doesn't display correctly, see [Fix issues with multiple Google accounts](https://www.budgetnsheets.com/support/known-issues/apps-script-issue-69270374).
 
 1. Create a new spreadsheet from the URL [sheets.google.com/create](https://sheets.google.com/create).
 2. Click **Add-ons** > **Budget n Sheets** > **Start budget sheet**.
