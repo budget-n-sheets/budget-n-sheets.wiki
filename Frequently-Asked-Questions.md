@@ -35,10 +35,11 @@ See [Deactivate or Uninstall](Deactivate-or-Uninstall).
 
 
 ### "You do not have access to perform that action."
-The error message _"You do not have access to perform that action. Please ask the owner of this item to grant access to you."_ is showed under two circumstances:
+The error message _"You do not have access to perform that action. Please ask the owner of this item to grant access to you."_ is shown under two circumstances:
 
-1. The user doesn't have the add-on installed and authorized. Install and authorize the add-on to fix the error message. Notice that if the user is an editor of the spreadsheet, [group roles](Changing-Settings#group) are in place.
-2. The user has [multiple Google accounts signed in at once](https://support.google.com/accounts/answer/1721977). In this instance, it is recommended the user use the browser in incognito/private mode. Read more [here](https://www.budgetnsheets.com/notice-to-x-frame).
+1. The user doesn't have the add-on installed and authorized. Install and authorize the add-on to fix this error.
+2. The user has [multiple Google accounts signed in at once](https://support.google.com/accounts/answer/1721977). See [Fix issues with multiple Google accounts](https://www.budgetnsheets.com/support/known-issues/apps-script-issue-69270374).
+3. The user is an editor of the budget sheet. Only the owner of the sheet has permission to change the settings of the add-on.
 
 
 ### Can I import/sync transactions with my bank?
