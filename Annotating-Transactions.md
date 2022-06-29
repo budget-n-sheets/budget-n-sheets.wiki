@@ -51,8 +51,8 @@ Credit card payments and refunds go in the **Cards** sheet. Before registering t
 
 day | description | card | value | tags
 --|--|--|--|--
-11 | Pizza | MC1234 | -10,00 | #pizza
-13 | Online shopping | MC1234O | -10,00
+11 | Pizza | MC1234 | -10.00 | #pizza
+13 | Online shopping | MC1234O | -10.00
 
 Here, `MC1234` is the code of a card, and `MC1234O` is its *alias*. A credit card refund goes like this:
 
@@ -60,6 +60,6 @@ Here, `MC1234` is the code of a card, and `MC1234O` is its *alias*. A credit car
 
 day | description | card | value | tags
 --|--|--|--|--
-11 | Pizza | MC1234 | -10,00 | #pizza
-13 | Online shopping | MC1234O | -10,00
-17 | Online shopping refund | MC1234O | 10,00
+11 | Pizza | MC1234 | -10.00 | #pizza
+13 | Online shopping | MC1234O | -10.00
+17 | Online shopping refund | MC1234O | 10.00
