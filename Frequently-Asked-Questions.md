@@ -81,4 +81,8 @@ See [Access to your Account - What are all these permissions?](Access-to-your-Ac
 
 
 ### How can I contribute?
-Currently, I'm not accepting contributions to the code as the add-on is being developed internally. You can donate to the developer [here](https://www.budgetnsheets.com/donate).
+- Rate the add-on in the [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/budget_n_sheets/628594713587).
+- Join the community [r/budgetnsheets](https://www.reddit.com/r/budgetnsheets/).
+- Report issuers and errors: [budgetnsheets.com/support](https://www.budgetnsheets.com/support).
+- Share your ideas, likes and dislikes, and suggest new features: [budgetnsheets.com/support](https://www.budgetnsheets.com/support) or [r/budgetnsheets](https://www.reddit.com/r/budgetnsheets/).
+- Buy the developer a cup of coffee: [budgetnsheets.com/donate](https://www.budgetnsheets.com/donate).
