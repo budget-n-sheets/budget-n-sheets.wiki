@@ -4,7 +4,7 @@
 
 You can edit the name, initial month, and initial balance of an account.
 
-1. Click **Add-ons** > **Budget n Sheets** > **Open panel** > **Accounts & Cards**.
+1. Click **Extensions** > **Budget n Sheets** > **Open panel** > **Accounts & Cards**.
 2. Select the panel **Accounts**.
 3. Select an account in the list.
 4. Edit the details and click **Save**.
@@ -43,21 +43,21 @@ Credit limit | The spreadsheet will try to calculate how much of the card's cred
 
 ## Add Card
 
-1. Click **Add-ons** > **Budget n Sheets** > **Open panel** > **Accounts & Cards**.
+1. Click **Extensions** > **Budget n Sheets** > **Open panel** > **Accounts & Cards**.
 2. Select the panel **Cards**.
 3. Click **+ Add card**.
 4. Fill in the form and click **Add**. **Code aliases** field is optional.
 
 ## Edit Card
 
-1. Click **Add-ons** > **Budget n Sheets** > **Open panel** > **Accounts & Cards**.
+1. Click **Extensions** > **Budget n Sheets** > **Open panel** > **Accounts & Cards**.
 2. Select the panel **Cards**.
 3. Select the card in the list.
 4. Edit the details and click **Save**. **Code aliases** field is optional.
 
 ## Remove Card
 
-1. Click **Add-ons** > **Budget n Sheets** > **Open panel** > **Accounts & Cards**.
+1. Click **Extensions** > **Budget n Sheets** > **Open panel** > **Accounts & Cards**.
 2. Select the panel **Cards**.
 3. Find the card and click **Remove**.
 4. Confirm you want to remove the card.
