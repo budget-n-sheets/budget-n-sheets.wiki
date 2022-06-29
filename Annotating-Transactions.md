@@ -40,12 +40,12 @@ day | description | value | tags
 
 ### Registering Income
 
-Use the tag `#rct` to mark an entry as income. If the entry is within an account table, the tag must be combined with the tag #dp or #trf.
+Use the tag `#inc` to mark an entry as income. If the entry is within an account table, the tag must be combined with `#dp` or `#trf`.
 
 
 ## Credit Card
 
-Credit card payments and refunds go in the **Cards** sheet. Before registering transactions, you need to [add a **Card**](Accounts-and-Cards#add-card) for each credit card. Each **Card** is identified by its code.
+Credit card payments and refunds go in the **Cards** sheet. Before registering transactions, you need to [add a **Card**](Accounts-and-Cards#add-card). Each **Card** is identified by its code.
 
 ### Payments
 
@@ -54,7 +54,7 @@ day | description | card | value | tags
 11 | Pizza | MC1234 | -10,00 | #pizza
 13 | Online shopping | MC1234O | -10,00
 
-Here, `MC1234` is the code of a card, and `MC1234O` is its alias. A credit card refund goes like this:
+Here, `MC1234` is the code of a card, and `MC1234O` is its *alias*. A credit card refund goes like this:
 
 ### Refunds
 
