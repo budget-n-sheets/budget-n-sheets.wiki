@@ -2,6 +2,19 @@
 
 **Budget n Sheets** is an add-on to create budget sheets where you can annotate expenses, income, and transactions. Unlike traditional budget spreadsheets *templates*, the add-on is capable of updating the layout of the spreadsheet, thus offering new format, calculations, and features, whereas the former is *static*.
 
+## 0. Intro to Google Sheets
+
+For an intro with Google Sheets, watch [**Google Sheets - Full Course**](https://youtu.be/N2opj8XzYBY?t=640) (0:10:40 - 0:23:02, ~12 min) video by **freeCodeCamp.org**. The time interval covers the essentials for you to get started with Google Sheets and Budget n Sheets. The following (selected) topics are great too:
+
+- [0:10:40](https://www.youtube.com/watch?v=N2opj8XzYBY&t=640) Anatomy of a Spreadsheet
+- [0:15:48](https://www.youtube.com/watch?v=N2opj8XzYBY&t=948) Data types
+- [0:49:31](https://www.youtube.com/watch?v=N2opj8XzYBY&t=2971) Copy & Pasting Data
+- [1:01:52](https://www.youtube.com/watch?v=N2opj8XzYBY&t=3712) Selecting & Moving Data
+
+
+You are encouraged to watch the full video to learn how to format data, write formulas, and build charts. Those are valuable skills on its own, and they will also be handy for you to analyze your own budget later on.
+
+
 ## 1. Install the Add-on
 
 Visit the [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/budget_n_sheets/628594713587) and click **Install** to install Budget n Sheets. Open a new Google Sheet to use the add-on: [sheets.google.com/create](https://sheets.google.com/create).
