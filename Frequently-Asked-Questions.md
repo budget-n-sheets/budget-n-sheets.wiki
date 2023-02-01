@@ -4,6 +4,7 @@
 * [How do I deactivate/uninstall the add-on?](#how-do-i-deactivateuninstall-the-add-on)
 * ["You do not have access to perform that action."](#you-do-not-have-access-to-perform-that-action)
 * [Can I import/sync transactions with my bank account?](#can-i-importsync-transactions-with-my-bank)
+* ["Session expired"](#session-expired)
 
 ### Spreadsheet
 * [My spreadsheet takes several seconds to calculate or load](#my-spreadsheet-takes-several-seconds-to-calculate-or-load)
@@ -43,7 +44,16 @@ The error message _"You do not have access to perform that action. Please ask th
 
 
 ### Can I import/sync transactions with my bank?
-No, the add-on doesn't import or sync any data with third-parties like banks.
+No, the add-on doesn't connect to external services.
+
+
+### "Session expired"
+If you see the message "Session expired", try these common fixes:
+
+* Start your browser in incognito/private mode
+* Update your browser
+* Restart your browser
+* Restart your computer
 
 ***
 
