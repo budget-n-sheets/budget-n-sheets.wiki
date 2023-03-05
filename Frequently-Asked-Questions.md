@@ -28,7 +28,7 @@ If you keep seeing the message "Please re-open the spreadsheet to update the add
 
 
 ### Is it free to use/ad-free/open source?
-Yes, yes and yes. The add-on does **not** run ads, there is no intention _ever_ to monetize the add-on, and the source-code is available at https://github.com/guimspace/budget-n-sheets.
+Yes, yes and yes. The add-on does **not** run ads, there is no intention _ever_ to monetize the add-on, and the source-code is available at https://github.com/budget-n-sheets/budget-n-sheets.
 
 
 ### How do I deactivate/uninstall the add-on?
@@ -79,7 +79,7 @@ Read more: [Protected sheets and ranges](Step-by-step-Introduction#protected-she
 
 
 ### "Last edit was made seconds ago by anonymous"
-The add-on has [custom functions](https://github.com/guimspace/budget-n-sheets/blob/master/src/custom_functions.js) for specific calculations. The custom functions re-calculates when you open or change the spreadsheet, and [they run as anonymous](https://developers.google.com/apps-script/guides/services/authorization#permissions_and_types_of_scripts).
+The add-on has [custom functions](https://github.com/budget-n-sheets/budget-n-sheets/blob/master/src/custom_functions.js) for specific calculations. The custom functions re-calculates when you open or change the spreadsheet, and [they run as anonymous](https://developers.google.com/apps-script/guides/services/authorization#permissions_and_types_of_scripts).
 
 ***
 
